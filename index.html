@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI File Organizer - Smart File Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --secondary: #10b981;
+            --accent: #f59e0b;
+            --dark: #1f2937;
+            --light: #f9fafb;
+            --border: #e5e7eb;
+            --text: #374151;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+            transition: var(--transition);
+        }
+
+        body.dark-mode {
+            background: #0f172a;
+            color: #e2e8f0;
+            --light: #1e293b;
+            --border: #334155;
+            --text: #cbd5e1;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            padding: 1.5rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .header {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex: 1;
+        }
+
+        .nav a {
+            color: var(--text);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .nav a:hover {
+            color: var(--primary);
+        }
+
+        .controls {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .select-wrapper {
+            position: relative;
+        }
+
+        select {
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            background: white;
+            color: var(--text);
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        body.dark-mode select {
+            background: #334155;
+            border-color: #475569;
+            color: #e2e8f0;
+        }
+
+        select:hover {
+            border-color: var(--primary);
+        }
+
+        select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .btn-icon {
+            width: 2.5rem;
+            height: 2.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            background: var(--light);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            font-size: 1.2rem;
+        }
+
+        .btn-icon:hover {
+            background: var(--border);
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            color: var(--dark);
+        }
+
+        body.dark-mode .hero h1 {
+            color: #f1f5f9;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #6b7280;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        body.dark-mode .hero p {
+            color: #94a3b8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--dark);
+        }
+
+        body.dark-mode .section-title {
+            color: #f1f5f9;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .feature-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        body.dark-mode .feature-card h3 {
+            color: #f1f5f9;
+        }
+
+        .feature-card p {
+            color: #6b7280;
+            font-size: 0.95rem;
+        }
+
+        body.dark-mode .feature-card p {
+            color: #94a3b8;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 4rem 0;
+            background: var(--light);
+        }
+
+        body.dark-mode .pricing {
+            background: #0f172a;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .pricing-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            border: 2px solid var(--border);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .pricing-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary);
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+        }
+
+        .pricing-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        body.dark-mode .pricing-card h3 {
+            color: #f1f5f9;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 1rem 0;
+        }
+
+        .pricing-card ul {
+            list-style: none;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .pricing-card li {
+            padding: 0.5rem 0;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+
+        body.dark-mode .pricing-card li {
+            color: #94a3b8;
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 4rem 0;
+        }
+
+        .faq-item {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 0.75rem;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .faq-item {
+            background: #1e293b;
+            border-color: #334155;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--dark);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .faq-question {
+            color: #f1f5f9;
+        }
+
+        .faq-question:hover {
+            background: var(--light);
+        }
+
+        body.dark-mode .faq-question:hover {
+            background: #334155;
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            color: #6b7280;
+            max-height: 0;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        body.dark-mode .faq-answer {
+            color: #94a3b8;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark);
+            color: white;
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            display: block;
+            color: #d1d5db;
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #374151;
+            padding-top: 2rem;
+            text-align: center;
+            color: #9ca3af;
+        }
+
+        /* Language Search */
+        .language-search {
+            position: relative;
+            width: 100%;
+            margin-bottom: 0.5rem;
+        }
+
+        .language-search input {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid var(--border);
+            border-radius: 0.4rem;
+            font-size: 0.9rem;
+        }
+
+        body.dark-mode .language-search input {
+            background: #334155;
+            border-color: #475569;
+            color: #e2e8f0;
+        }
+
+        .language-options {
+            max-height: 200px;
+            overflow-y: auto;
+            border: 1px solid var(--border);
+            border-top: none;
+            border-radius: 0 0 0.4rem 0.4rem;
+            background: white;
+        }
+
+        body.dark-mode .language-options {
+            background: #334155;
+            border-color: #475569;
+        }
+
+        .language-option {
+            padding: 0.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .language-option:hover {
+            background: var(--light);
+        }
+
+        body.dark-mode .language-option:hover {
+            background: #475569;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero {
+                padding: 3rem 0;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="#" class="logo">📁 AI File Organizer</a>
+            <nav class="nav">
+                <a onclick="scrollToSection('features')">Features</a>
+                <a onclick="scrollToSection('pricing')">Pricing</a>
+                <a onclick="scrollToSection('faq')">FAQ</a>
+            </nav>
+            <div class="controls">
+                <div class="select-wrapper">
+                    <select id="languageSelect" onchange="changeLanguage(this.value)">
+                        <option value="en">English</option>
+                        <option value="zh">中文</option>
+                        <option value="ja">日本語</option>
+                        <option value="ko">한국어</option>
+                        <option value="es">Español</option>
+                        <option value="fr">Français</option>
+                        <option value="de">Deutsch</option>
+                        <option value="it">Italiano</option>
+                        <option value="pt">Português</option>
+                        <option value="ru">Русский</option>
+                        <option value="ar">العربية</option>
+                        <option value="th">ไทย</option>
+                        <option value="vi">Tiếng Việt</option>
+                        <option value="id">Bahasa Indonesia</option>
+                        <option value="fil">Filipino</option>
+                        <option value="ms">Bahasa Melayu</option>
+                        <option value="tr">Türkçe</option>
+                    </select>
+                </div>
+                <div class="select-wrapper">
+                    <select id="themeSelect" onchange="changeTheme(this.value)">
+                        <option value="minimalist">Minimalist</option>
+                        <option value="colorful">Colorful</option>
+                        <option value="professional">Professional</option>
+                    </select>
+                </div>
+                <button class="btn-icon" onclick="toggleDarkMode()" title="Toggle dark mode">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 id="hero-title">Smart File Organization with AI</h1>
+            <p id="hero-subtitle">Organize your files automatically using artificial intelligence. Save time, stay organized.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="btn-download">Download Now</button>
+                <button class="btn btn-secondary" id="btn-learn">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title" id="features-title">Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3 id="feature1-title">AI Classification</h3>
+                    <p id="feature1-desc">Automatically classify files using advanced machine learning algorithms</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 id="feature2-title">Fast & Efficient</h3>
+                    <p id="feature2-desc">Process thousands of files in seconds with optimized performance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 id="feature3-title">Secure</h3>
+                    <p id="feature3-desc">Your files stay on your computer. We never upload or store your data</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">↩️</div>
+                    <h3 id="feature4-title">Undo/Redo</h3>
+                    <p id="feature4-desc">Easily undo or redo any organization action with one click</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3 id="feature5-title">Search</h3>
+                    <p id="feature5-desc">Quickly find files with powerful search and filter capabilities</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3 id="feature6-title">Customizable</h3>
+                    <p id="feature6-desc">Create custom organization rules that match your workflow</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title" id="pricing-title">Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 id="price1-name">Free</h3>
+                    <div class="price">$0</div>
+                    <p id="price1-desc">Forever free</p>
+                    <ul>
+                        <li id="price1-f1">✓ Basic AI classification</li>
+                        <li id="price1-f2">✓ Up to 1,000 files/month</li>
+                        <li id="price1-f3">✓ Community support</li>
+                    </ul>
+                    <button class="btn btn-secondary" id="price1-btn">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <h3 id="price2-name">Pro</h3>
+                    <div class="price">$9.99</div>
+                    <p id="price2-desc">Per month</p>
+                    <ul>
+                        <li id="price2-f1">✓ Advanced AI classification</li>
+                        <li id="price2-f2">✓ Unlimited files</li>
+                        <li id="price2-f3">✓ Priority support</li>
+                        <li id="price2-f4">✓ Custom rules</li>
+                    </ul>
+                    <button class="btn btn-primary" id="price2-btn">Start Free Trial</button>
+                </div>
+                <div class="pricing-card">
+                    <h3 id="price3-name">Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <p id="price3-desc">For teams</p>
+                    <ul>
+                        <li id="price3-f1">✓ Everything in Pro</li>
+                        <li id="price3-f2">✓ Team collaboration</li>
+                        <li id="price3-f3">✓ Dedicated support</li>
+                        <li id="price3-f4">✓ Custom integration</li>
+                    </ul>
+                    <button class="btn btn-secondary" id="price3-btn">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+            <div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span id="faq-q1">How does AI classification work?</span>
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer" id="faq-a1">Our AI analyzes file names, extensions, and content to intelligently categorize files into appropriate folders based on patterns it learns from your organization habits.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span id="faq-q2">Is my data safe?</span>
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer" id="faq-a2">Yes! All processing happens locally on your computer. We never upload, store, or access your files. Your data remains completely private and secure.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span id="faq-q3">Can I undo changes?</span>
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer" id="faq-a3">Absolutely! Every action can be undone with a single click. You can also redo actions if needed. We keep a complete history of all changes.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span id="faq-q4">What file types are supported?</span>
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer" id="faq-a4">We support all file types! Documents, images, videos, audio, archives, and more. The AI learns to organize any file type you have.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Download</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">License</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p id="footer-text">&copy; 2024 AI File Organizer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                'hero-title': 'Smart File Organization with AI',
+                'hero-subtitle': 'Organize your files automatically using artificial intelligence. Save time, stay organized.',
+                'btn-download': 'Download Now',
+                'btn-learn': 'Learn More',
+                'features-title': 'Features',
+                'feature1-title': 'AI Classification',
+                'feature1-desc': 'Automatically classify files using advanced machine learning algorithms',
+                'feature2-title': 'Fast & Efficient',
+                'feature2-desc': 'Process thousands of files in seconds with optimized performance',
+                'feature3-title': 'Secure',
+                'feature3-desc': 'Your files stay on your computer. We never upload or store your data',
+                'feature4-title': 'Undo/Redo',
+                'feature4-desc': 'Easily undo or redo any organization action with one click',
+                'feature5-title': 'Search',
+                'feature5-desc': 'Quickly find files with powerful search and filter capabilities',
+                'feature6-title': 'Customizable',
+                'feature6-desc': 'Create custom organization rules that match your workflow',
+                'pricing-title': 'Pricing',
+                'price1-name': 'Free',
+                'price1-desc': 'Forever free',
+                'price1-f1': '✓ Basic AI classification',
+                'price1-f2': '✓ Up to 1,000 files/month',
+                'price1-f3': '✓ Community support',
+                'price1-btn': 'Get Started',
+                'price2-name': 'Pro',
+                'price2-desc': 'Per month',
+                'price2-f1': '✓ Advanced AI classification',
+                'price2-f2': '✓ Unlimited files',
+                'price2-f3': '✓ Priority support',
+                'price2-f4': '✓ Custom rules',
+                'price2-btn': 'Start Free Trial',
+                'price3-name': 'Enterprise',
+                'price3-desc': 'For teams',
+                'price3-f1': '✓ Everything in Pro',
+                'price3-f2': '✓ Team collaboration',
+                'price3-f3': '✓ Dedicated support',
+                'price3-f4': '✓ Custom integration',
+                'price3-btn': 'Contact Sales',
+                'faq-title': 'Frequently Asked Questions',
+                'faq-q1': 'How does AI classification work?',
+                'faq-a1': 'Our AI analyzes file names, extensions, and content to intelligently categorize files into appropriate folders based on patterns it learns from your organization habits.',
+                'faq-q2': 'Is my data safe?',
+                'faq-a2': 'Yes! All processing happens locally on your computer. We never upload, store, or access your files. Your data remains completely private and secure.',
+                'faq-q3': 'Can I undo changes?',
+                'faq-a3': 'Absolutely! Every action can be undone with a single click. You can also redo actions if needed. We keep a complete history of all changes.',
+                'faq-q4': 'What file types are supported?',
+                'faq-a4': 'We support all file types! Documents, images, videos, audio, archives, and more. The AI learns to organize any file type you have.',
+                'footer-text': '&copy; 2024 AI File Organizer. All rights reserved.'
+            },
+            zh: {
+                'hero-title': '使用 AI 智能整理文件',
+                'hero-subtitle': '使用人工智能自動整理您的文件。節省時間，保持有序。',
+                'btn-download': '立即下載',
+                'btn-learn': '了解更多',
+                'features-title': '功能特性',
+                'feature1-title': 'AI 分類',
+                'feature1-desc': '使用先進的機器學習算法自動分類文件',
+                'feature2-title': '快速高效',
+                'feature2-desc': '在幾秒內處理數千個文件，性能優化',
+                'feature3-title': '安全保護',
+                'feature3-desc': '您的文件保留在您的電腦上。我們不上傳或存儲您的數據',
+                'feature4-title': '撤銷/重做',
+                'feature4-desc': '輕鬆撤銷或重做任何組織操作',
+                'feature5-title': '搜尋功能',
+                'feature5-desc': '使用強大的搜尋和篩選功能快速找到文件',
+                'feature6-title': '可自訂',
+                'feature6-desc': '創建符合您工作流程的自訂組織規則',
+                'pricing-title': '定價',
+                'price1-name': '免費版',
+                'price1-desc': '永遠免費',
+                'price1-f1': '✓ 基本 AI 分類',
+                'price1-f2': '✓ 每月最多 1,000 個文件',
+                'price1-f3': '✓ 社區支持',
+                'price1-btn': '開始使用',
+                'price2-name': '專業版',
+                'price2-desc': '每月',
+                'price2-f1': '✓ 高級 AI 分類',
+                'price2-f2': '✓ 無限文件',
+                'price2-f3': '✓ 優先支持',
+                'price2-f4': '✓ 自訂規則',
+                'price2-btn': '開始免費試用',
+                'price3-name': '企業版',
+                'price3-desc': '適用於團隊',
+                'price3-f1': '✓ 專業版的所有功能',
+                'price3-f2': '✓ 團隊協作',
+                'price3-f3': '✓ 專屬支持',
+                'price3-f4': '✓ 自訂集成',
+                'price3-btn': '聯絡銷售',
+                'faq-title': '常見問題',
+                'faq-q1': 'AI 分類如何工作？',
+                'faq-a1': '我們的 AI 分析文件名稱、擴展名和內容，根據您的組織習慣學到的模式將文件智能分類到適當的文件夾中。',
+                'faq-q2': '我的數據安全嗎？',
+                'faq-a2': '是的！所有處理都在您的電腦上本地進行。我們不上傳、存儲或訪問您的文件。您的數據完全私密和安全。',
+                'faq-q3': '我可以撤銷更改嗎？',
+                'faq-a3': '當然可以！每個操作都可以通過單擊撤銷。如果需要，您也可以重做操作。我們保留所有更改的完整歷史記錄。',
+                'faq-q4': '支持哪些文件類型？',
+                'faq-a4': '我們支持所有文件類型！文檔、圖像、視頻、音頻、存檔等。AI 可以學習組織任何文件類型。',
+                'footer-text': '&copy; 2024 AI 檔案管家。版權所有。'
+            },
+            ja: {
+                'hero-title': 'AI を使用したスマートファイル整理',
+                'hero-subtitle': '人工知能を使用してファイルを自動的に整理します。時間を節約し、整理を保ちます。',
+                'btn-download': '今すぐダウンロード',
+                'btn-learn': '詳細を見る',
+                'features-title': '機能',
+                'feature1-title': 'AI 分類',
+                'feature1-desc': '高度な機械学習アルゴリズムを使用してファイルを自動的に分類',
+                'feature2-title': '高速で効率的',
+                'feature2-desc': '最適化されたパフォーマンスで数秒で数千のファイルを処理',
+                'feature3-title': 'セキュア',
+                'feature3-desc': 'ファイルはコンピュータに保存されます。アップロードや保存はしません',
+                'feature4-title': '元に戻す/やり直す',
+                'feature4-desc': 'ワンクリックで組織化操作を簡単に元に戻すまたはやり直す',
+                'feature5-title': '検索',
+                'feature5-desc': '強力な検索とフィルター機能でファイルをすばやく検索',
+                'feature6-title': 'カスタマイズ可能',
+                'feature6-desc': 'ワークフローに合わせてカスタム組織ルールを作成',
+                'pricing-title': '価格',
+                'price1-name': '無料',
+                'price1-desc': '永遠に無料',
+                'price1-f1': '✓ 基本的な AI 分類',
+                'price1-f2': '✓ 月最大 1,000 ファイル',
+                'price1-f3': '✓ コミュニティサポート',
+                'price1-btn': '開始する',
+                'price2-name': 'Pro',
+                'price2-desc': '月額',
+                'price2-f1': '✓ 高度な AI 分類',
+                'price2-f2': '✓ 無制限ファイル',
+                'price2-f3': '✓ 優先サポート',
+                'price2-f4': '✓ カスタムルール',
+                'price2-btn': '無料トライアルを開始',
+                'price3-name': 'エンタープライズ',
+                'price3-desc': 'チーム向け',
+                'price3-f1': '✓ Pro のすべて',
+                'price3-f2': '✓ チームコラボレーション',
+                'price3-f3': '✓ 専任サポート',
+                'price3-f4': '✓ カスタム統合',
+                'price3-btn': '営業に連絡',
+                'faq-title': 'よくある質問',
+                'faq-q1': 'AI 分類はどのように機能しますか？',
+                'faq-a1': '当社の AI はファイル名、拡張子、コンテンツを分析し、組織化の習慣から学習したパターンに基づいてファイルを適切なフォルダに分類します。',
+                'faq-q2': 'データは安全ですか？',
+                'faq-a2': 'はい！すべての処理はコンピュータ上でローカルに行われます。ファイルのアップロード、保存、アクセスはしません。データは完全にプライベートで安全です。',
+                'faq-q3': '変更を元に戻すことはできますか？',
+                'faq-a3': 'もちろんです！すべてのアクションは 1 回のクリックで元に戻すことができます。必要に応じてやり直すこともできます。すべての変更の完全な履歴を保持します。',
+                'faq-q4': 'サポートされているファイルタイプは何ですか？',
+                'faq-a4': 'すべてのファイルタイプをサポートしています！ドキュメント、画像、ビデオ、オーディオ、アーカイブなど。AI はあらゆるファイルタイプの整理を学習できます。',
+                'footer-text': '&copy; 2024 AI ファイルオーガナイザー。著作権所有。'
+            }
+        };
+
+        let currentLanguage = 'en';
+        let isDarkMode = false;
+        let currentTheme = 'minimalist';
+
+        function changeLanguage(lang) {
+            currentLanguage = lang;
+            updateLanguage();
+        }
+
+        function updateLanguage() {
+            const t = translations[currentLanguage] || translations['en'];
+            for (const [key, value] of Object.entries(t)) {
+                const element = document.getElementById(key);
+                if (element) {
+                    element.innerHTML = value;
+                }
+            }
+        }
+
+        function changeTheme(theme) {
+            currentTheme = theme;
+            // Theme switching logic can be added here
+        }
+
+        function toggleDarkMode() {
+            isDarkMode = !isDarkMode;
+            document.body.classList.toggle('dark-mode');
+        }
+
+        function toggleFAQ(element) {
+            element.parentElement.classList.toggle('active');
+        }
+
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Initialize
+        updateLanguage();
+    </script>
+</body>
+</html>
