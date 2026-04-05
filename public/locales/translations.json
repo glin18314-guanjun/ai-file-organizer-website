@@ -1,0 +1,1896 @@
+{
+  "zh-TW": {
+    "nav": {
+      "features": "功能介紹",
+      "pricing": "定價",
+      "download": "下載",
+      "faq": "常見問題",
+      "contact": "聯絡我們"
+    },
+    "hero": {
+      "title": "整理檔案，輕鬆自在",
+      "subtitle": "AI 自動分類，一鍵整理，快速搜尋。讓您在資訊爆炸時代快速篩選真正有用的知識。",
+      "cta": "免費下載試用版",
+      "learnMore": "了解更多"
+    },
+    "features": {
+      "feature1": "一鍵整理",
+      "feature1Desc": "AI 自動分析檔案內容，智能分類，無需手動操作。",
+      "feature2": "快速搜尋",
+      "feature2Desc": "輸入任何關鍵字，AI 幫您找到相關檔案，跨資料夾搜尋。",
+      "feature3": "撤銷恢復",
+      "feature3Desc": "不滿意分類結果？一鍵恢復，試用版 5 次，完整版無限。"
+    },
+    "testimonials": {
+      "user1": "小王 - 上班族",
+      "testimonial1": "終於找到了整理檔案的好幫手！省了我好多時間。",
+      "user2": "李同學 - 學生",
+      "testimonial2": "考卷、教材、筆記全部自動分類，學習效率提高了！",
+      "user3": "王老師 - 教師",
+      "testimonial3": "管理教學資料變得超簡單，推薦給所有老師！"
+    },
+    "styles": {
+      "minimalist": "極簡現代風",
+      "colorful": "彩色活力風",
+      "professional": "專業商務風"
+    },
+    "pricing": {
+      "trial": "試用版",
+      "trialPrice": "免費",
+      "trialDesc": "完全免費，無需付費",
+      "monthly": "月訂閱",
+      "monthlyPrice": "$4.99 USD / 月",
+      "monthlyDesc": "隨時取消，無長期承諾",
+      "yearly": "年訂閱",
+      "yearlyPrice": "$39.99 USD / 年",
+      "yearlyDesc": "省 33%，最受歡迎",
+      "lifetime": "終身版",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "一次付費，永久使用"
+    },
+    "download": {
+      "title": "下載應用程式",
+      "subtitle": "選擇您的操作系統",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "敬請期待"
+    },
+    "faq": {
+      "q1": "應用程式支持哪些檔案類型？",
+      "a1": "支持所有常見檔案類型，包括文檔、圖片、視頻、音頻、壓縮檔等。",
+      "q2": "AI 分類準確率有多高？",
+      "a2": "準確率達到 85% 以上。不滿意可以手動調整。",
+      "q3": "我的檔案會被上傳到雲端嗎？",
+      "a3": "不會。所有檔案都存儲在您的本地電腦上。",
+      "q4": "可以隨時升級嗎？",
+      "a4": "可以。隨時購買完整版。"
+    },
+    "contact": {
+      "title": "聯絡我們",
+      "email": "contact@ai-file-organizer.com",
+      "name": "名稱",
+      "message": "訊息",
+      "submit": "提交"
+    }
+  },
+  "zh-CN": {
+    "nav": {
+      "features": "功能介绍",
+      "pricing": "定价",
+      "download": "下载",
+      "faq": "常见问题",
+      "contact": "联系我们"
+    },
+    "hero": {
+      "title": "整理文件，轻松自在",
+      "subtitle": "AI 自动分类，一键整理，快速搜索。让您在信息爆炸时代快速筛选真正有用的知识。",
+      "cta": "免费下载试用版",
+      "learnMore": "了解更多"
+    },
+    "features": {
+      "feature1": "一键整理",
+      "feature1Desc": "AI 自动分析文件内容，智能分类，无需手动操作。",
+      "feature2": "快速搜索",
+      "feature2Desc": "输入任何关键字，AI 帮您找到相关文件，跨文件夹搜索。",
+      "feature3": "撤销恢复",
+      "feature3Desc": "不满意分类结果？一键恢复，试用版 5 次，完整版无限。"
+    },
+    "testimonials": {
+      "user1": "小王 - 上班族",
+      "testimonial1": "终于找到了整理文件的好帮手！省了我好多时间。",
+      "user2": "李同学 - 学生",
+      "testimonial2": "考卷、教材、笔记全部自动分类，学习效率提高了！",
+      "user3": "王老师 - 教师",
+      "testimonial3": "管理教学资料变得超简单，推荐给所有老师！"
+    },
+    "styles": {
+      "minimalist": "极简现代风",
+      "colorful": "彩色活力风",
+      "professional": "专业商务风"
+    },
+    "pricing": {
+      "trial": "试用版",
+      "trialPrice": "免费",
+      "trialDesc": "完全免费，无需付费",
+      "monthly": "月订阅",
+      "monthlyPrice": "$4.99 USD / 月",
+      "monthlyDesc": "随时取消，无长期承诺",
+      "yearly": "年订阅",
+      "yearlyPrice": "$39.99 USD / 年",
+      "yearlyDesc": "省 33%，最受欢迎",
+      "lifetime": "终身版",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "一次付费，永久使用"
+    },
+    "download": {
+      "title": "下载应用程序",
+      "subtitle": "选择您的操作系统",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "敬请期待"
+    },
+    "faq": {
+      "q1": "应用程序支持哪些文件类型？",
+      "a1": "支持所有常见文件类型，包括文档、图片、视频、音频、压缩档等。",
+      "q2": "AI 分类准确率有多高？",
+      "a2": "准确率达到 85% 以上。不满意可以手动调整。",
+      "q3": "我的文件会被上传到云端吗？",
+      "a3": "不会。所有文件都存储在您的本地电脑上。",
+      "q4": "可以随时升级吗？",
+      "a4": "可以。随时购买完整版。"
+    },
+    "contact": {
+      "title": "联系我们",
+      "email": "contact@ai-file-organizer.com",
+      "name": "名称",
+      "message": "消息",
+      "submit": "提交"
+    }
+  },
+  "en": {
+    "nav": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "download": "Download",
+      "faq": "FAQ",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Organize Files, Feel Relaxed",
+      "subtitle": "AI automatic classification, one-click organization, fast search. Help you quickly filter truly useful knowledge in the age of information explosion.",
+      "cta": "Download Free Trial",
+      "learnMore": "Learn More"
+    },
+    "features": {
+      "feature1": "One-Click Organization",
+      "feature1Desc": "AI automatically analyzes file content, intelligent classification, no manual operation needed.",
+      "feature2": "Fast Search",
+      "feature2Desc": "Enter any keyword, AI helps you find related files, search across folders.",
+      "feature3": "Undo & Restore",
+      "feature3Desc": "Not satisfied with classification? One-click restore, 5 times for trial, unlimited for full version."
+    },
+    "testimonials": {
+      "user1": "John - Office Worker",
+      "testimonial1": "Finally found a great helper for organizing files! Saved me so much time.",
+      "user2": "Sarah - Student",
+      "testimonial2": "Exams, materials, notes all automatically classified, learning efficiency improved!",
+      "user3": "Prof. Smith - Teacher",
+      "testimonial3": "Managing teaching materials became super easy, recommended to all teachers!"
+    },
+    "styles": {
+      "minimalist": "Minimalist Modern",
+      "colorful": "Colorful Vibrant",
+      "professional": "Professional Business"
+    },
+    "pricing": {
+      "trial": "Trial Version",
+      "trialPrice": "Free",
+      "trialDesc": "Completely free, no payment required",
+      "monthly": "Monthly",
+      "monthlyPrice": "$4.99 USD / month",
+      "monthlyDesc": "Cancel anytime, no long-term commitment",
+      "yearly": "Yearly",
+      "yearlyPrice": "$39.99 USD / year",
+      "yearlyDesc": "Save 33%, most popular",
+      "lifetime": "Lifetime",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "One-time payment, lifetime use"
+    },
+    "download": {
+      "title": "Download Application",
+      "subtitle": "Choose Your Operating System",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Coming Soon"
+    },
+    "faq": {
+      "q1": "What file types does the application support?",
+      "a1": "Supports all common file types including documents, images, videos, audio, archives, etc.",
+      "q2": "How accurate is AI classification?",
+      "a2": "Accuracy reaches 85% and above. Can be manually adjusted if not satisfied.",
+      "q3": "Will my files be uploaded to the cloud?",
+      "a3": "No. All files are stored on your local computer.",
+      "q4": "Can I upgrade anytime?",
+      "a4": "Yes. You can purchase the full version anytime."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Name",
+      "message": "Message",
+      "submit": "Submit"
+    }
+  },
+  "ja": {
+    "nav": {
+      "features": "機能",
+      "pricing": "価格",
+      "download": "ダウンロード",
+      "faq": "よくある質問",
+      "contact": "お問い合わせ"
+    },
+    "hero": {
+      "title": "ファイルを整理して、リラックス",
+      "subtitle": "AI自動分類、ワンクリック整理、高速検索。情報爆発の時代に本当に役立つ知識を素早くフィルタリングするのに役立ちます。",
+      "cta": "無料試用版をダウンロード",
+      "learnMore": "詳細を見る"
+    },
+    "features": {
+      "feature1": "ワンクリック整理",
+      "feature1Desc": "AIがファイルの内容を自動分析し、インテリジェント分類を行います。手動操作は不要です。",
+      "feature2": "高速検索",
+      "feature2Desc": "任意のキーワードを入力すると、AIが関連ファイルを見つけ、フォルダ全体を検索します。",
+      "feature3": "取り消しと復元",
+      "feature3Desc": "分類結果に満足できない場合は、ワンクリックで復元できます。試用版は5回、完全版は無制限です。"
+    },
+    "testimonials": {
+      "user1": "田中太郎 - オフィスワーカー",
+      "testimonial1": "やっとファイル整理の素晴らしいヘルパーを見つけました！時間を大幅に節約できました。",
+      "user2": "佐藤花子 - 学生",
+      "testimonial2": "試験、教材、ノートがすべて自動分類されて、学習効率が向上しました！",
+      "user3": "山田先生 - 教師",
+      "testimonial3": "教材の管理が非常に簡単になりました。すべての先生にお勧めします！"
+    },
+    "styles": {
+      "minimalist": "ミニマリスト現代風",
+      "colorful": "カラフル活力風",
+      "professional": "プロフェッショナルビジネス風"
+    },
+    "pricing": {
+      "trial": "試用版",
+      "trialPrice": "無料",
+      "trialDesc": "完全無料、支払い不要",
+      "monthly": "月額",
+      "monthlyPrice": "$4.99 USD / 月",
+      "monthlyDesc": "いつでもキャンセル可能、長期契約なし",
+      "yearly": "年額",
+      "yearlyPrice": "$39.99 USD / 年",
+      "yearlyDesc": "33% 節約、最も人気",
+      "lifetime": "ライフタイム",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "一度の支払いで永久使用"
+    },
+    "download": {
+      "title": "アプリケーションをダウンロード",
+      "subtitle": "お使いのオペレーティングシステムを選択してください",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "近日公開予定"
+    },
+    "faq": {
+      "q1": "アプリケーションはどのようなファイル形式をサポートしていますか？",
+      "a1": "ドキュメント、画像、ビデオ、オーディオ、アーカイブなど、すべての一般的なファイル形式をサポートしています。",
+      "q2": "AI分類の精度はどのくらいですか？",
+      "a2": "精度は85%以上に達します。満足できない場合は手動で調整できます。",
+      "q3": "ファイルはクラウドにアップロードされますか？",
+      "a3": "いいえ。すべてのファイルはローカルコンピュータに保存されます。",
+      "q4": "いつでもアップグレードできますか？",
+      "a4": "はい。いつでも完全版を購入できます。"
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "email": "contact@ai-file-organizer.com",
+      "name": "名前",
+      "message": "メッセージ",
+      "submit": "送信"
+    }
+  },
+  "ko": {
+    "nav": {
+      "features": "기능",
+      "pricing": "가격",
+      "download": "다운로드",
+      "faq": "자주 묻는 질문",
+      "contact": "문의"
+    },
+    "hero": {
+      "title": "파일을 정리하고 편안함을 느끼세요",
+      "subtitle": "AI 자동 분류, 한 번의 클릭으로 정리, 빠른 검색. 정보 폭발의 시대에 정말 유용한 지식을 빠르게 필터링하는 데 도움이 됩니다.",
+      "cta": "무료 평가판 다운로드",
+      "learnMore": "자세히 알아보기"
+    },
+    "features": {
+      "feature1": "한 번의 클릭으로 정리",
+      "feature1Desc": "AI가 파일 내용을 자동으로 분석하고 지능형 분류를 수행합니다. 수동 작업이 필요하지 않습니다.",
+      "feature2": "빠른 검색",
+      "feature2Desc": "키워드를 입력하면 AI가 관련 파일을 찾고 폴더 전체를 검색합니다.",
+      "feature3": "실행 취소 및 복원",
+      "feature3Desc": "분류 결과가 마음에 들지 않으면 한 번의 클릭으로 복원할 수 있습니다. 평가판은 5회, 완전판은 무제한입니다."
+    },
+    "testimonials": {
+      "user1": "김철수 - 직장인",
+      "testimonial1": "드디어 파일 정리를 위한 좋은 도우미를 찾았습니다! 많은 시간을 절약했습니다.",
+      "user2": "이영희 - 학생",
+      "testimonial2": "시험지, 교재, 노트가 모두 자동으로 분류되어 학습 효율이 향상되었습니다!",
+      "user3": "박선생님 - 교사",
+      "testimonial3": "교수 자료 관리가 매우 쉬워졌습니다. 모든 교사에게 추천합니다!"
+    },
+    "styles": {
+      "minimalist": "미니멀 모던",
+      "colorful": "컬러풀 활기",
+      "professional": "프로페셔널 비즈니스"
+    },
+    "pricing": {
+      "trial": "평가판",
+      "trialPrice": "무료",
+      "trialDesc": "완전 무료, 결제 불필요",
+      "monthly": "월간",
+      "monthlyPrice": "$4.99 USD / 월",
+      "monthlyDesc": "언제든지 취소 가능, 장기 계약 없음",
+      "yearly": "연간",
+      "yearlyPrice": "$39.99 USD / 년",
+      "yearlyDesc": "33% 절약, 가장 인기",
+      "lifetime": "라이프타임",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "일회 결제, 평생 사용"
+    },
+    "download": {
+      "title": "애플리케이션 다운로드",
+      "subtitle": "운영 체제를 선택하세요",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "곧 출시 예정"
+    },
+    "faq": {
+      "q1": "애플리케이션은 어떤 파일 형식을 지원합니까?",
+      "a1": "문서, 이미지, 비디오, 오디오, 아카이브 등 모든 일반적인 파일 형식을 지원합니다.",
+      "q2": "AI 분류의 정확도는 어느 정도입니까?",
+      "a2": "정확도는 85% 이상에 도달합니다. 만족하지 않으면 수동으로 조정할 수 있습니다.",
+      "q3": "내 파일이 클라우드에 업로드됩니까?",
+      "a3": "아니요. 모든 파일은 로컬 컴퓨터에 저장됩니다.",
+      "q4": "언제든지 업그레이드할 수 있습니까?",
+      "a4": "예. 언제든지 완전판을 구매할 수 있습니다."
+    },
+    "contact": {
+      "title": "문의",
+      "email": "contact@ai-file-organizer.com",
+      "name": "이름",
+      "message": "메시지",
+      "submit": "제출"
+    }
+  },
+  "es": {
+    "nav": {
+      "features": "Características",
+      "pricing": "Precios",
+      "download": "Descargar",
+      "faq": "Preguntas Frecuentes",
+      "contact": "Contacto"
+    },
+    "hero": {
+      "title": "Organiza Archivos, Siéntete Relajado",
+      "subtitle": "Clasificación automática por IA, organización de un clic, búsqueda rápida. Te ayuda a filtrar rápidamente el conocimiento realmente útil en la era de la explosión de información.",
+      "cta": "Descargar Versión de Prueba Gratuita",
+      "learnMore": "Más Información"
+    },
+    "features": {
+      "feature1": "Organización de Un Clic",
+      "feature1Desc": "La IA analiza automáticamente el contenido del archivo, clasificación inteligente, sin necesidad de operación manual.",
+      "feature2": "Búsqueda Rápida",
+      "feature2Desc": "Ingresa cualquier palabra clave, la IA te ayuda a encontrar archivos relacionados, busca en carpetas.",
+      "feature3": "Deshacer y Restaurar",
+      "feature3Desc": "¿No satisfecho con el resultado de clasificación? Restaurar de un clic, 5 veces para prueba, ilimitado para versión completa."
+    },
+    "testimonials": {
+      "user1": "Juan - Trabajador de Oficina",
+      "testimonial1": "¡Finalmente encontré un gran ayudante para organizar archivos! Me ahorró mucho tiempo.",
+      "user2": "María - Estudiante",
+      "testimonial2": "¡Exámenes, materiales, notas se clasifican automáticamente, la eficiencia del aprendizaje mejoró!",
+      "user3": "Prof. García - Profesor",
+      "testimonial3": "¡Gestionar materiales de enseñanza se volvió muy fácil, recomendado para todos los profesores!"
+    },
+    "styles": {
+      "minimalist": "Minimalista Moderno",
+      "colorful": "Colorido Vibrante",
+      "professional": "Profesional Empresarial"
+    },
+    "pricing": {
+      "trial": "Versión de Prueba",
+      "trialPrice": "Gratis",
+      "trialDesc": "Completamente gratis, sin pago requerido",
+      "monthly": "Mensual",
+      "monthlyPrice": "$4.99 USD / mes",
+      "monthlyDesc": "Cancelar en cualquier momento, sin compromiso a largo plazo",
+      "yearly": "Anual",
+      "yearlyPrice": "$39.99 USD / año",
+      "yearlyDesc": "Ahorra 33%, más popular",
+      "lifetime": "De por Vida",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Pago único, uso de por vida"
+    },
+    "download": {
+      "title": "Descargar Aplicación",
+      "subtitle": "Elige Tu Sistema Operativo",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Próximamente"
+    },
+    "faq": {
+      "q1": "¿Qué tipos de archivo admite la aplicación?",
+      "a1": "Admite todos los tipos de archivo comunes incluyendo documentos, imágenes, videos, audio, archivos, etc.",
+      "q2": "¿Cuál es la precisión de la clasificación por IA?",
+      "a2": "La precisión alcanza el 85% y superior. Se puede ajustar manualmente si no está satisfecho.",
+      "q3": "¿Se cargarán mis archivos en la nube?",
+      "a3": "No. Todos los archivos se almacenan en tu computadora local.",
+      "q4": "¿Puedo actualizar en cualquier momento?",
+      "a4": "Sí. Puedes comprar la versión completa en cualquier momento."
+    },
+    "contact": {
+      "title": "Contacto",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nombre",
+      "message": "Mensaje",
+      "submit": "Enviar"
+    }
+  },
+  "fr": {
+    "nav": {
+      "features": "Caractéristiques",
+      "pricing": "Tarification",
+      "download": "Télécharger",
+      "faq": "FAQ",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Organisez les Fichiers, Détendez-vous",
+      "subtitle": "Classification automatique par IA, organisation en un clic, recherche rapide. Vous aide à filtrer rapidement les connaissances vraiment utiles à l'ère de l'explosion informationnelle.",
+      "cta": "Télécharger la Version d'Essai Gratuite",
+      "learnMore": "En Savoir Plus"
+    },
+    "features": {
+      "feature1": "Organisation en Un Clic",
+      "feature1Desc": "L'IA analyse automatiquement le contenu du fichier, classification intelligente, aucune opération manuelle requise.",
+      "feature2": "Recherche Rapide",
+      "feature2Desc": "Entrez n'importe quel mot-clé, l'IA vous aide à trouver les fichiers associés, recherchez dans les dossiers.",
+      "feature3": "Annuler et Restaurer",
+      "feature3Desc": "Pas satisfait du résultat de la classification ? Restaurer en un clic, 5 fois pour l'essai, illimité pour la version complète."
+    },
+    "testimonials": {
+      "user1": "Pierre - Travailleur de Bureau",
+      "testimonial1": "Enfin trouvé un excellent assistant pour organiser les fichiers ! M'a fait gagner beaucoup de temps.",
+      "user2": "Sophie - Étudiante",
+      "testimonial2": "Les examens, les matériaux, les notes sont tous classés automatiquement, l'efficacité d'apprentissage s'est améliorée !",
+      "user3": "Prof. Dupont - Professeur",
+      "testimonial3": "La gestion du matériel pédagogique est devenue très facile, recommandé à tous les professeurs !"
+    },
+    "styles": {
+      "minimalist": "Minimaliste Moderne",
+      "colorful": "Coloré Vibrant",
+      "professional": "Professionnel Affaires"
+    },
+    "pricing": {
+      "trial": "Version d'Essai",
+      "trialPrice": "Gratuit",
+      "trialDesc": "Complètement gratuit, aucun paiement requis",
+      "monthly": "Mensuel",
+      "monthlyPrice": "$4.99 USD / mois",
+      "monthlyDesc": "Annuler à tout moment, aucun engagement à long terme",
+      "yearly": "Annuel",
+      "yearlyPrice": "$39.99 USD / an",
+      "yearlyDesc": "Économisez 33%, le plus populaire",
+      "lifetime": "À Vie",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Paiement unique, utilisation à vie"
+    },
+    "download": {
+      "title": "Télécharger l'Application",
+      "subtitle": "Choisissez Votre Système d'Exploitation",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "À Venir"
+    },
+    "faq": {
+      "q1": "Quels types de fichiers l'application prend-elle en charge ?",
+      "a1": "Prend en charge tous les types de fichiers courants, notamment les documents, images, vidéos, audio, archives, etc.",
+      "q2": "Quelle est la précision de la classification par IA ?",
+      "a2": "La précision atteint 85% et plus. Peut être ajustée manuellement si non satisfait.",
+      "q3": "Mes fichiers seront-ils téléchargés dans le cloud ?",
+      "a3": "Non. Tous les fichiers sont stockés sur votre ordinateur local.",
+      "q4": "Puis-je mettre à niveau à tout moment ?",
+      "a4": "Oui. Vous pouvez acheter la version complète à tout moment."
+    },
+    "contact": {
+      "title": "Contact",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nom",
+      "message": "Message",
+      "submit": "Soumettre"
+    }
+  },
+  "de": {
+    "nav": {
+      "features": "Funktionen",
+      "pricing": "Preise",
+      "download": "Download",
+      "faq": "Häufig Gestellte Fragen",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Organisieren Sie Dateien, Entspannen Sie sich",
+      "subtitle": "KI-automatische Klassifizierung, One-Click-Organisation, schnelle Suche. Hilft Ihnen, wirklich nützliches Wissen im Zeitalter der Informationsexplosion schnell zu filtern.",
+      "cta": "Kostenlose Testversion Herunterladen",
+      "learnMore": "Weitere Informationen"
+    },
+    "features": {
+      "feature1": "One-Click-Organisation",
+      "feature1Desc": "KI analysiert automatisch den Dateiinhalt, intelligente Klassifizierung, keine manuelle Bedienung erforderlich.",
+      "feature2": "Schnelle Suche",
+      "feature2Desc": "Geben Sie ein beliebiges Schlüsselwort ein, KI hilft Ihnen, verwandte Dateien zu finden, durchsuchen Sie Ordner.",
+      "feature3": "Rückgängig Machen und Wiederherstellen",
+      "feature3Desc": "Mit dem Klassifizierungsergebnis nicht zufrieden? One-Click-Wiederherstellung, 5 Mal für Testversion, unbegrenzt für Vollversion."
+    },
+    "testimonials": {
+      "user1": "Hans - Büroangestellter",
+      "testimonial1": "Endlich einen großartigen Helfer zur Dateiverwaltung gefunden! Hat mir viel Zeit gespart.",
+      "user2": "Anna - Studentin",
+      "testimonial2": "Prüfungen, Materialien, Notizen werden alle automatisch klassifiziert, Lerneffizienz verbessert!",
+      "user3": "Prof. Schmidt - Lehrer",
+      "testimonial3": "Die Verwaltung von Unterrichtsmaterialien wurde sehr einfach, empfohlen für alle Lehrer!"
+    },
+    "styles": {
+      "minimalist": "Minimalistisch Modern",
+      "colorful": "Farbenfroh Lebhaft",
+      "professional": "Professionell Geschäft"
+    },
+    "pricing": {
+      "trial": "Testversion",
+      "trialPrice": "Kostenlos",
+      "trialDesc": "Völlig kostenlos, keine Zahlung erforderlich",
+      "monthly": "Monatlich",
+      "monthlyPrice": "$4.99 USD / Monat",
+      "monthlyDesc": "Jederzeit kündbar, keine langfristige Verpflichtung",
+      "yearly": "Jährlich",
+      "yearlyPrice": "$39.99 USD / Jahr",
+      "yearlyDesc": "Sparen Sie 33%, am beliebtesten",
+      "lifetime": "Lebenslang",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Einmalige Zahlung, lebenslange Nutzung"
+    },
+    "download": {
+      "title": "Anwendung Herunterladen",
+      "subtitle": "Wählen Sie Ihr Betriebssystem",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Demnächst"
+    },
+    "faq": {
+      "q1": "Welche Dateitypen unterstützt die Anwendung?",
+      "a1": "Unterstützt alle gängigen Dateitypen einschließlich Dokumente, Bilder, Videos, Audio, Archive usw.",
+      "q2": "Wie genau ist die KI-Klassifizierung?",
+      "a2": "Die Genauigkeit erreicht 85% und darüber. Kann manuell angepasst werden, wenn nicht zufrieden.",
+      "q3": "Werden meine Dateien in die Cloud hochgeladen?",
+      "a3": "Nein. Alle Dateien werden auf Ihrem lokalen Computer gespeichert.",
+      "q4": "Kann ich jederzeit aktualisieren?",
+      "a4": "Ja. Sie können die Vollversion jederzeit kaufen."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Name",
+      "message": "Nachricht",
+      "submit": "Absenden"
+    }
+  },
+  "it": {
+    "nav": {
+      "features": "Caratteristiche",
+      "pricing": "Prezzi",
+      "download": "Scarica",
+      "faq": "Domande Frequenti",
+      "contact": "Contatti"
+    },
+    "hero": {
+      "title": "Organizza File, Rilassati",
+      "subtitle": "Classificazione automatica con IA, organizzazione con un clic, ricerca veloce. Ti aiuta a filtrare rapidamente le conoscenze veramente utili nell'era dell'esplosione informativa.",
+      "cta": "Scarica Versione di Prova Gratuita",
+      "learnMore": "Scopri di Più"
+    },
+    "features": {
+      "feature1": "Organizzazione con Un Clic",
+      "feature1Desc": "L'IA analizza automaticamente il contenuto del file, classificazione intelligente, nessuna operazione manuale richiesta.",
+      "feature2": "Ricerca Veloce",
+      "feature2Desc": "Inserisci qualsiasi parola chiave, l'IA ti aiuta a trovare file correlati, cerca nelle cartelle.",
+      "feature3": "Annulla e Ripristina",
+      "feature3Desc": "Non soddisfatto del risultato della classificazione? Ripristino con un clic, 5 volte per la prova, illimitato per la versione completa."
+    },
+    "testimonials": {
+      "user1": "Marco - Impiegato d'Ufficio",
+      "testimonial1": "Finalmente trovato un grande aiutante per organizzare i file! Mi ha risparmiato molto tempo.",
+      "user2": "Giulia - Studentessa",
+      "testimonial2": "Esami, materiali, appunti sono tutti classificati automaticamente, l'efficienza di apprendimento è migliorata!",
+      "user3": "Prof. Rossi - Insegnante",
+      "testimonial3": "La gestione del materiale didattico è diventata molto facile, consigliato a tutti gli insegnanti!"
+    },
+    "styles": {
+      "minimalist": "Minimalista Moderno",
+      "colorful": "Colorato Vibrante",
+      "professional": "Professionale Affari"
+    },
+    "pricing": {
+      "trial": "Versione di Prova",
+      "trialPrice": "Gratuito",
+      "trialDesc": "Completamente gratuito, nessun pagamento richiesto",
+      "monthly": "Mensile",
+      "monthlyPrice": "$4.99 USD / mese",
+      "monthlyDesc": "Annulla in qualsiasi momento, nessun impegno a lungo termine",
+      "yearly": "Annuale",
+      "yearlyPrice": "$39.99 USD / anno",
+      "yearlyDesc": "Risparmia 33%, il più popolare",
+      "lifetime": "Vita",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Pagamento unico, uso a vita"
+    },
+    "download": {
+      "title": "Scarica Applicazione",
+      "subtitle": "Scegli il Tuo Sistema Operativo",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Prossimamente"
+    },
+    "faq": {
+      "q1": "Quali tipi di file supporta l'applicazione?",
+      "a1": "Supporta tutti i tipi di file comuni inclusi documenti, immagini, video, audio, archivi, ecc.",
+      "q2": "Quale è l'accuratezza della classificazione IA?",
+      "a2": "L'accuratezza raggiunge l'85% e oltre. Può essere regolata manualmente se non soddisfatto.",
+      "q3": "I miei file verranno caricati nel cloud?",
+      "a3": "No. Tutti i file sono archiviati sul tuo computer locale.",
+      "q4": "Posso aggiornare in qualsiasi momento?",
+      "a4": "Sì. Puoi acquistare la versione completa in qualsiasi momento."
+    },
+    "contact": {
+      "title": "Contatti",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nome",
+      "message": "Messaggio",
+      "submit": "Invia"
+    }
+  },
+  "pt": {
+    "nav": {
+      "features": "Recursos",
+      "pricing": "Preços",
+      "download": "Download",
+      "faq": "Perguntas Frequentes",
+      "contact": "Contato"
+    },
+    "hero": {
+      "title": "Organize Arquivos, Relaxe",
+      "subtitle": "Classificação automática por IA, organização com um clique, busca rápida. Ajuda você a filtrar rapidamente o conhecimento verdadeiramente útil na era da explosão informativa.",
+      "cta": "Baixar Versão de Teste Gratuita",
+      "learnMore": "Saiba Mais"
+    },
+    "features": {
+      "feature1": "Organização com Um Clique",
+      "feature1Desc": "A IA analisa automaticamente o conteúdo do arquivo, classificação inteligente, nenhuma operação manual necessária.",
+      "feature2": "Busca Rápida",
+      "feature2Desc": "Digite qualquer palavra-chave, a IA o ajuda a encontrar arquivos relacionados, pesquise em pastas.",
+      "feature3": "Desfazer e Restaurar",
+      "feature3Desc": "Não satisfeito com o resultado da classificação? Restauração com um clique, 5 vezes para teste, ilimitado para versão completa."
+    },
+    "testimonials": {
+      "user1": "João - Trabalhador de Escritório",
+      "testimonial1": "Finalmente encontrei um ótimo assistente para organizar arquivos! Economizou muito tempo.",
+      "user2": "Maria - Estudante",
+      "testimonial2": "Provas, materiais, anotações são todos classificados automaticamente, eficiência de aprendizado melhorou!",
+      "user3": "Prof. Silva - Professor",
+      "testimonial3": "Gerenciar material didático ficou muito fácil, recomendado para todos os professores!"
+    },
+    "styles": {
+      "minimalist": "Minimalista Moderno",
+      "colorful": "Colorido Vibrante",
+      "professional": "Profissional Negócios"
+    },
+    "pricing": {
+      "trial": "Versão de Teste",
+      "trialPrice": "Gratuito",
+      "trialDesc": "Completamente gratuito, nenhum pagamento necessário",
+      "monthly": "Mensal",
+      "monthlyPrice": "$4.99 USD / mês",
+      "monthlyDesc": "Cancelar a qualquer momento, sem compromisso a longo prazo",
+      "yearly": "Anual",
+      "yearlyPrice": "$39.99 USD / ano",
+      "yearlyDesc": "Economize 33%, mais popular",
+      "lifetime": "Vitalício",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Pagamento único, uso vitalício"
+    },
+    "download": {
+      "title": "Baixar Aplicativo",
+      "subtitle": "Escolha Seu Sistema Operacional",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Em Breve"
+    },
+    "faq": {
+      "q1": "Quais tipos de arquivo o aplicativo suporta?",
+      "a1": "Suporta todos os tipos de arquivo comuns, incluindo documentos, imagens, vídeos, áudio, arquivos, etc.",
+      "q2": "Qual é a precisão da classificação por IA?",
+      "a2": "A precisão atinge 85% e acima. Pode ser ajustada manualmente se não satisfeito.",
+      "q3": "Meus arquivos serão enviados para a nuvem?",
+      "a3": "Não. Todos os arquivos são armazenados no seu computador local.",
+      "q4": "Posso atualizar a qualquer momento?",
+      "a4": "Sim. Você pode comprar a versão completa a qualquer momento."
+    },
+    "contact": {
+      "title": "Contato",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nome",
+      "message": "Mensagem",
+      "submit": "Enviar"
+    }
+  },
+  "ru": {
+    "nav": {
+      "features": "Функции",
+      "pricing": "Цены",
+      "download": "Загрузить",
+      "faq": "Часто Задаваемые Вопросы",
+      "contact": "Контакт"
+    },
+    "hero": {
+      "title": "Организуйте Файлы, Расслабьтесь",
+      "subtitle": "Автоматическая классификация ИИ, организация одним щелчком, быстрый поиск. Помогает вам быстро отфильтровать действительно полезные знания в эпоху информационного взрыва.",
+      "cta": "Загрузить Бесплатную Пробную Версию",
+      "learnMore": "Узнать Больше"
+    },
+    "features": {
+      "feature1": "Организация Одним Щелчком",
+      "feature1Desc": "ИИ автоматически анализирует содержимое файла, интеллектуальная классификация, ручная операция не требуется.",
+      "feature2": "Быстрый Поиск",
+      "feature2Desc": "Введите любое ключевое слово, ИИ помогает вам найти связанные файлы, поиск в папках.",
+      "feature3": "Отменить и Восстановить",
+      "feature3Desc": "Не удовлетворены результатом классификации? Восстановление одним щелчком, 5 раз для пробной версии, неограниченно для полной версии."
+    },
+    "testimonials": {
+      "user1": "Иван - Офисный Работник",
+      "testimonial1": "Наконец нашел отличного помощника для организации файлов! Сэкономил мне много времени.",
+      "user2": "Мария - Студентка",
+      "testimonial2": "Экзамены, материалы, заметки все автоматически классифицируются, эффективность обучения улучшилась!",
+      "user3": "Проф. Петров - Учитель",
+      "testimonial3": "Управление учебными материалами стало очень простым, рекомендуется всем учителям!"
+    },
+    "styles": {
+      "minimalist": "Минималистский Современный",
+      "colorful": "Цветной Яркий",
+      "professional": "Профессиональный Бизнес"
+    },
+    "pricing": {
+      "trial": "Пробная Версия",
+      "trialPrice": "Бесплатно",
+      "trialDesc": "Полностью бесплатно, оплата не требуется",
+      "monthly": "Ежемесячно",
+      "monthlyPrice": "$4.99 USD / месяц",
+      "monthlyDesc": "Отмена в любое время, без долгосрочных обязательств",
+      "yearly": "Ежегодно",
+      "yearlyPrice": "$39.99 USD / год",
+      "yearlyDesc": "Экономия 33%, самый популярный",
+      "lifetime": "Пожизненно",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Единовременный платеж, пожизненное использование"
+    },
+    "download": {
+      "title": "Загрузить Приложение",
+      "subtitle": "Выберите Вашу Операционную Систему",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Скоро"
+    },
+    "faq": {
+      "q1": "Какие типы файлов поддерживает приложение?",
+      "a1": "Поддерживает все распространенные типы файлов, включая документы, изображения, видео, аудио, архивы и т. д.",
+      "q2": "Какова точность классификации ИИ?",
+      "a2": "Точность достигает 85% и выше. Может быть отрегулирована вручную, если не удовлетворены.",
+      "q3": "Будут ли мои файлы загружены в облако?",
+      "a3": "Нет. Все файлы хранятся на вашем локальном компьютере.",
+      "q4": "Могу ли я обновить в любое время?",
+      "a4": "Да. Вы можете купить полную версию в любое время."
+    },
+    "contact": {
+      "title": "Контакт",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Имя",
+      "message": "Сообщение",
+      "submit": "Отправить"
+    }
+  },
+  "ar": {
+    "nav": {
+      "features": "الميزات",
+      "pricing": "الأسعار",
+      "download": "تحميل",
+      "faq": "الأسئلة الشائعة",
+      "contact": "اتصل بنا"
+    },
+    "hero": {
+      "title": "نظم الملفات، استرخ",
+      "subtitle": "تصنيف تلقائي بالذكاء الاصطناعي، تنظيم بنقرة واحدة، بحث سريع. يساعدك على تصفية المعرفة المفيدة حقًا في عصر الانفجار المعلوماتي.",
+      "cta": "تحميل النسخة التجريبية المجانية",
+      "learnMore": "تعرف على المزيد"
+    },
+    "features": {
+      "feature1": "تنظيم بنقرة واحدة",
+      "feature1Desc": "يحلل الذكاء الاصطناعي تلقائيًا محتوى الملف، تصنيف ذكي، لا تحتاج إلى عملية يدوية.",
+      "feature2": "بحث سريع",
+      "feature2Desc": "أدخل أي كلمة رئيسية، يساعدك الذكاء الاصطناعي في العثور على الملفات ذات الصلة، ابحث في المجلدات.",
+      "feature3": "التراجع والاستعادة",
+      "feature3Desc": "غير راضٍ عن نتيجة التصنيف؟ الاستعادة بنقرة واحدة، 5 مرات للنسخة التجريبية، غير محدود للنسخة الكاملة."
+    },
+    "testimonials": {
+      "user1": "أحمد - موظف مكتب",
+      "testimonial1": "أخيرًا وجدت مساعدًا رائعًا لتنظيم الملفات! وفر لي الكثير من الوقت.",
+      "user2": "فاطمة - طالبة",
+      "testimonial2": "الامتحانات والمواد والملاحظات يتم تصنيفها تلقائيًا، تحسنت كفاءة التعلم!",
+      "user3": "الأستاذ محمد - معلم",
+      "testimonial3": "أصبح إدارة مواد التدريس سهلة جدًا، موصى به لجميع المعلمين!"
+    },
+    "styles": {
+      "minimalist": "بسيط حديث",
+      "colorful": "ملون نابض",
+      "professional": "احترافي الأعمال"
+    },
+    "pricing": {
+      "trial": "النسخة التجريبية",
+      "trialPrice": "مجاني",
+      "trialDesc": "مجاني تماما، لا يتطلب دفع",
+      "monthly": "شهري",
+      "monthlyPrice": "$4.99 USD / شهر",
+      "monthlyDesc": "الإلغاء في أي وقت، بدون التزام طويل الأجل",
+      "yearly": "سنوي",
+      "yearlyPrice": "$39.99 USD / سنة",
+      "yearlyDesc": "وفر 33%، الأكثر شعبية",
+      "lifetime": "مدى الحياة",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "دفع لمرة واحدة، استخدام مدى الحياة"
+    },
+    "download": {
+      "title": "تحميل التطبيق",
+      "subtitle": "اختر نظام التشغيل الخاص بك",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "قريبا"
+    },
+    "faq": {
+      "q1": "ما أنواع الملفات التي يدعمها التطبيق؟",
+      "a1": "يدعم جميع أنواع الملفات الشائعة بما في ذلك المستندات والصور ومقاطع الفيديو والصوت والأرشيفات وما إلى ذلك.",
+      "q2": "ما مدى دقة تصنيف الذكاء الاصطناعي؟",
+      "a2": "تصل الدقة إلى 85% وما فوق. يمكن تعديلها يدويًا إذا لم تكن راضيًا.",
+      "q3": "هل سيتم تحميل ملفاتي إلى السحابة؟",
+      "a3": "لا. يتم تخزين جميع الملفات على جهاز الكمبيوتر المحلي الخاص بك.",
+      "q4": "هل يمكنني الترقية في أي وقت؟",
+      "a4": "نعم. يمكنك شراء النسخة الكاملة في أي وقت."
+    },
+    "contact": {
+      "title": "اتصل بنا",
+      "email": "contact@ai-file-organizer.com",
+      "name": "الاسم",
+      "message": "الرسالة",
+      "submit": "إرسال"
+    }
+  },
+  "th": {
+    "nav": {
+      "features": "คุณสมบัติ",
+      "pricing": "ราคา",
+      "download": "ดาวน์โหลด",
+      "faq": "คำถามที่พบบ่อย",
+      "contact": "ติดต่อเรา"
+    },
+    "hero": {
+      "title": "จัดระเบียบไฟล์ รู้สึกผ่อนคลาย",
+      "subtitle": "การจำแนกประเภทอัตโนมัติด้วย AI การจัดระเบียบด้วยคลิกเดียว การค้นหาอย่างรวดเร็ว ช่วยให้คุณกรองความรู้ที่มีประโยชน์จริงๆ ในยุคของการระเบิดข้อมูล",
+      "cta": "ดาวน์โหลดเวอร์ชันทดลองฟรี",
+      "learnMore": "เรียนรู้เพิ่มเติม"
+    },
+    "features": {
+      "feature1": "จัดระเบียบด้วยคลิกเดียว",
+      "feature1Desc": "AI วิเคราะห์เนื้อหาไฟล์โดยอัตโนมัติ การจำแนกประเภทอย่างชาญฉลาด ไม่ต้องดำเนินการด้วยตนเอง",
+      "feature2": "การค้นหาอย่างรวดเร็ว",
+      "feature2Desc": "ป้อนคำหลักใดๆ AI ช่วยคุณค้นหาไฟล์ที่เกี่ยวข้อง ค้นหาในโฟลเดอร์",
+      "feature3": "เลิกทำและกู้คืน",
+      "feature3Desc": "ไม่พอใจกับผลการจำแนก? กู้คืนด้วยคลิกเดียว 5 ครั้งสำหรับเวอร์ชันทดลอง ไม่จำกัดสำหรับเวอร์ชันเต็ม"
+    },
+    "testimonials": {
+      "user1": "สมชาย - พนักงานสำนักงาน",
+      "testimonial1": "ในที่สุดก็พบผู้ช่วยที่ยอดเยี่ยมในการจัดระเบียบไฟล์! ช่วยประหยัดเวลาให้ฉันมากมาย",
+      "user2": "สมหญิง - นักเรียน",
+      "testimonial2": "ข้อสอบ เอกสาร บันทึกย่อ ทั้งหมดจำแนกประเภทโดยอัตโนมัติ ประสิทธิภาพการเรียนรู้ดีขึ้น!",
+      "user3": "ศ.ดร. สมศักดิ์ - ครู",
+      "testimonial3": "การจัดการเอกสารการสอนกลายเป็นเรื่องง่ายมาก แนะนำให้ครูทุกคน!"
+    },
+    "styles": {
+      "minimalist": "มินิมัลลิสต์สมัยใหม่",
+      "colorful": "สีสันสดใส",
+      "professional": "ธุรกิจมืออาชีพ"
+    },
+    "pricing": {
+      "trial": "เวอร์ชันทดลอง",
+      "trialPrice": "ฟรี",
+      "trialDesc": "ฟรีทั้งหมด ไม่ต้องชำระเงิน",
+      "monthly": "รายเดือน",
+      "monthlyPrice": "$4.99 USD / เดือน",
+      "monthlyDesc": "ยกเลิกได้ตลอดเวลา ไม่มีข้อผูกมัดระยะยาว",
+      "yearly": "รายปี",
+      "yearlyPrice": "$39.99 USD / ปี",
+      "yearlyDesc": "ประหยัด 33% ได้รับความนิยมมากที่สุด",
+      "lifetime": "ตลอดชีวิต",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "ชำระครั้งเดียว ใช้ตลอดชีวิต"
+    },
+    "download": {
+      "title": "ดาวน์โหลดแอปพลิเคชัน",
+      "subtitle": "เลือกระบบปฏิบัติการของคุณ",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "เร็วๆ นี้"
+    },
+    "faq": {
+      "q1": "แอปพลิเคชันรองรับไฟล์ประเภทใด",
+      "a1": "รองรับไฟล์ทั่วไปทั้งหมด รวมถึงเอกสาร รูปภาพ วิดีโอ เสียง ไฟล์เก็บถาวร เป็นต้น",
+      "q2": "ความแม่นยำของการจำแนก AI เป็นเท่าไหร่",
+      "a2": "ความแม่นยำถึง 85% ขึ้นไป สามารถปรับแต่งด้วยตนเองหากไม่พอใจ",
+      "q3": "ไฟล์ของฉันจะถูกอัปโหลดไปยังคลาวด์หรือไม่",
+      "a3": "ไม่ ไฟล์ทั้งหมดเก็บไว้บนคอมพิวเตอร์ของคุณ",
+      "q4": "ฉันสามารถอัปเกรดได้ตลอดเวลาหรือไม่",
+      "a4": "ใช่ คุณสามารถซื้อเวอร์ชันเต็มได้ตลอดเวลา"
+    },
+    "contact": {
+      "title": "ติดต่อเรา",
+      "email": "contact@ai-file-organizer.com",
+      "name": "ชื่อ",
+      "message": "ข้อความ",
+      "submit": "ส่ง"
+    }
+  },
+  "vi": {
+    "nav": {
+      "features": "Tính Năng",
+      "pricing": "Giá",
+      "download": "Tải Xuống",
+      "faq": "Câu Hỏi Thường Gặp",
+      "contact": "Liên Hệ"
+    },
+    "hero": {
+      "title": "Tổ Chức Tệp, Thư Giãn",
+      "subtitle": "Phân loại tự động bằng AI, tổ chức một cú nhấp chuột, tìm kiếm nhanh. Giúp bạn nhanh chóng lọc ra kiến thức thực sự hữu ích trong thời đại bùng nổ thông tin.",
+      "cta": "Tải Xuống Phiên Bản Dùng Thử Miễn Phí",
+      "learnMore": "Tìm Hiểu Thêm"
+    },
+    "features": {
+      "feature1": "Tổ Chức Một Cú Nhấp Chuột",
+      "feature1Desc": "AI tự động phân tích nội dung tệp, phân loại thông minh, không cần thao tác thủ công.",
+      "feature2": "Tìm Kiếm Nhanh",
+      "feature2Desc": "Nhập bất kỳ từ khóa nào, AI giúp bạn tìm các tệp liên quan, tìm kiếm trong các thư mục.",
+      "feature3": "Hoàn Tác và Khôi Phục",
+      "feature3Desc": "Không hài lòng với kết quả phân loại? Khôi phục một cú nhấp chuột, 5 lần cho phiên bản dùng thử, không giới hạn cho phiên bản đầy đủ."
+    },
+    "testimonials": {
+      "user1": "Nguyễn Văn A - Nhân Viên Văn Phòng",
+      "testimonial1": "Cuối cùng cũng tìm được trợ thủ tuyệt vời để tổ chức tệp! Tiết kiệm cho tôi rất nhiều thời gian.",
+      "user2": "Trần Thị B - Sinh Viên",
+      "testimonial2": "Đề thi, tài liệu, ghi chú đều được phân loại tự động, hiệu quả học tập tăng lên!",
+      "user3": "Thầy Lê Văn C - Giáo Viên",
+      "testimonial3": "Quản lý tài liệu giảng dạy trở nên rất dễ dàng, khuyến nghị cho tất cả giáo viên!"
+    },
+    "styles": {
+      "minimalist": "Tối Giản Hiện Đại",
+      "colorful": "Đầy Màu Sắc Sôi Động",
+      "professional": "Chuyên Nghiệp Kinh Doanh"
+    },
+    "pricing": {
+      "trial": "Phiên Bản Dùng Thử",
+      "trialPrice": "Miễn Phí",
+      "trialDesc": "Hoàn toàn miễn phí, không cần thanh toán",
+      "monthly": "Hàng Tháng",
+      "monthlyPrice": "$4.99 USD / tháng",
+      "monthlyDesc": "Hủy bất kỳ lúc nào, không có cam kết dài hạn",
+      "yearly": "Hàng Năm",
+      "yearlyPrice": "$39.99 USD / năm",
+      "yearlyDesc": "Tiết kiệm 33%, phổ biến nhất",
+      "lifetime": "Trọn Đời",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Thanh toán một lần, sử dụng trọn đời"
+    },
+    "download": {
+      "title": "Tải Xuống Ứng Dụng",
+      "subtitle": "Chọn Hệ Điều Hành Của Bạn",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Sắp Ra Mắt"
+    },
+    "faq": {
+      "q1": "Ứng dụng hỗ trợ những loại tệp nào?",
+      "a1": "Hỗ trợ tất cả các loại tệp phổ biến bao gồm tài liệu, hình ảnh, video, âm thanh, lưu trữ, v.v.",
+      "q2": "Độ chính xác của phân loại AI là bao nhiêu?",
+      "a2": "Độ chính xác đạt 85% trở lên. Có thể điều chỉnh thủ công nếu không hài lòng.",
+      "q3": "Tệp của tôi có được tải lên đám mây không?",
+      "a3": "Không. Tất cả các tệp được lưu trữ trên máy tính cục bộ của bạn.",
+      "q4": "Tôi có thể nâng cấp bất kỳ lúc nào không?",
+      "a4": "Có. Bạn có thể mua phiên bản đầy đủ bất kỳ lúc nào."
+    },
+    "contact": {
+      "title": "Liên Hệ",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Tên",
+      "message": "Tin Nhắn",
+      "submit": "Gửi"
+    }
+  },
+  "id": {
+    "nav": {
+      "features": "Fitur",
+      "pricing": "Harga",
+      "download": "Unduh",
+      "faq": "Pertanyaan Umum",
+      "contact": "Hubungi Kami"
+    },
+    "hero": {
+      "title": "Atur File, Bersantai",
+      "subtitle": "Klasifikasi otomatis AI, organisasi satu klik, pencarian cepat. Membantu Anda dengan cepat menyaring pengetahuan yang benar-benar berguna di era ledakan informasi.",
+      "cta": "Unduh Versi Uji Coba Gratis",
+      "learnMore": "Pelajari Lebih Lanjut"
+    },
+    "features": {
+      "feature1": "Organisasi Satu Klik",
+      "feature1Desc": "AI secara otomatis menganalisis konten file, klasifikasi cerdas, tidak perlu operasi manual.",
+      "feature2": "Pencarian Cepat",
+      "feature2Desc": "Masukkan kata kunci apa pun, AI membantu Anda menemukan file terkait, cari di folder.",
+      "feature3": "Batalkan dan Pulihkan",
+      "feature3Desc": "Tidak puas dengan hasil klasifikasi? Pulihkan satu klik, 5 kali untuk uji coba, tidak terbatas untuk versi lengkap."
+    },
+    "testimonials": {
+      "user1": "Budi - Karyawan Kantor",
+      "testimonial1": "Akhirnya menemukan asisten hebat untuk mengatur file! Menghemat banyak waktu saya.",
+      "user2": "Siti - Siswa",
+      "testimonial2": "Ujian, materi, catatan semuanya diklasifikasikan secara otomatis, efisiensi belajar meningkat!",
+      "user3": "Pak Hendra - Guru",
+      "testimonial3": "Mengelola materi pengajaran menjadi sangat mudah, direkomendasikan untuk semua guru!"
+    },
+    "styles": {
+      "minimalist": "Minimalis Modern",
+      "colorful": "Penuh Warna Meriah",
+      "professional": "Profesional Bisnis"
+    },
+    "pricing": {
+      "trial": "Versi Uji Coba",
+      "trialPrice": "Gratis",
+      "trialDesc": "Sepenuhnya gratis, tidak perlu pembayaran",
+      "monthly": "Bulanan",
+      "monthlyPrice": "$4.99 USD / bulan",
+      "monthlyDesc": "Batalkan kapan saja, tidak ada komitmen jangka panjang",
+      "yearly": "Tahunan",
+      "yearlyPrice": "$39.99 USD / tahun",
+      "yearlyDesc": "Hemat 33%, paling populer",
+      "lifetime": "Seumur Hidup",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Pembayaran sekali, penggunaan seumur hidup"
+    },
+    "download": {
+      "title": "Unduh Aplikasi",
+      "subtitle": "Pilih Sistem Operasi Anda",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Segera Hadir"
+    },
+    "faq": {
+      "q1": "Jenis file apa yang didukung aplikasi?",
+      "a1": "Mendukung semua jenis file umum termasuk dokumen, gambar, video, audio, arsip, dll.",
+      "q2": "Seberapa akurat klasifikasi AI?",
+      "a2": "Akurasi mencapai 85% dan lebih tinggi. Dapat disesuaikan secara manual jika tidak puas.",
+      "q3": "Apakah file saya akan diunggah ke cloud?",
+      "a3": "Tidak. Semua file disimpan di komputer lokal Anda.",
+      "q4": "Bisakah saya upgrade kapan saja?",
+      "a4": "Ya. Anda dapat membeli versi lengkap kapan saja."
+    },
+    "contact": {
+      "title": "Hubungi Kami",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nama",
+      "message": "Pesan",
+      "submit": "Kirim"
+    }
+  },
+  "fil": {
+    "nav": {
+      "features": "Mga Katangian",
+      "pricing": "Presyo",
+      "download": "I-download",
+      "faq": "Mga Madalas na Tanong",
+      "contact": "Makipag-ugnayan"
+    },
+    "hero": {
+      "title": "Ayusin ang Mga File, Magpahinga",
+      "subtitle": "Awtomatikong pag-uuri ng AI, one-click na organisasyon, mabilis na paghahanap. Tumutulong sa iyo na mabilis na salain ang tunay na kapaki-pakinabang na kaalaman sa panahon ng pagsabog ng impormasyon.",
+      "cta": "I-download ang Libreng Trial Version",
+      "learnMore": "Matuto Pa"
+    },
+    "features": {
+      "feature1": "One-Click na Organisasyon",
+      "feature1Desc": "Ang AI ay awtomatikong nag-aanalisa ng nilalaman ng file, matalinong pag-uuri, walang kailangang manual na operasyon.",
+      "feature2": "Mabilis na Paghahanap",
+      "feature2Desc": "Magpasok ng anumang keyword, tumutulong ang AI sa iyo na mahanap ang mga kaugnay na file, maghanap sa mga folder.",
+      "feature3": "Bawiin at Ibalik",
+      "feature3Desc": "Hindi ka nasiyahan sa resulta ng pag-uuri? Bawiin ng isang click, 5 beses para sa trial, walang hanggan para sa full version."
+    },
+    "testimonials": {
+      "user1": "Juan - Empleyado ng Opisina",
+      "testimonial1": "Nahanap ko na ang mahusay na tulong para sa pag-ayos ng mga file! Nakatipid ako ng maraming oras.",
+      "user2": "Maria - Estudyante",
+      "testimonial2": "Ang mga pagsusulit, materyales, mga tala ay lahat ay awtomatikong inuri, ang kahusayan ng pag-aaral ay tumaas!",
+      "user3": "Prof. Santos - Guro",
+      "testimonial3": "Ang pag-manage ng mga materyales sa pagtuturo ay naging napakadali, inirerekomenda sa lahat ng guro!"
+    },
+    "styles": {
+      "minimalist": "Minimalist Modernong",
+      "colorful": "Makulay na Vibrant",
+      "professional": "Propesyonal na Negosyo"
+    },
+    "pricing": {
+      "trial": "Trial Version",
+      "trialPrice": "Libre",
+      "trialDesc": "Ganap na libre, walang kailangang bayad",
+      "monthly": "Buwanan",
+      "monthlyPrice": "$4.99 USD / buwan",
+      "monthlyDesc": "Kanselahin anumang oras, walang pangmatagalang pangako",
+      "yearly": "Taunang",
+      "yearlyPrice": "$39.99 USD / taon",
+      "yearlyDesc": "Makatipid ng 33%, pinakasikat",
+      "lifetime": "Habambuhay",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Isang pagbabayad, habambuhay na paggamit"
+    },
+    "download": {
+      "title": "I-download ang Application",
+      "subtitle": "Piliin ang Iyong Operating System",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Paparating na"
+    },
+    "faq": {
+      "q1": "Anong mga uri ng file ang sinusuportahan ng application?",
+      "a1": "Sinusuportahan ang lahat ng karaniwang uri ng file kabilang ang mga dokumento, larawan, video, tunog, arkibo, atd.",
+      "q2": "Gaano katumpak ang pag-uuri ng AI?",
+      "a2": "Ang katumpakan ay umaabot sa 85% at higit pa. Maaaring i-adjust nang manu-mano kung hindi nasiyahan.",
+      "q3": "Aakyatin ba ang aking mga file sa cloud?",
+      "a3": "Hindi. Ang lahat ng mga file ay nakaimbak sa iyong lokal na computer.",
+      "q4": "Maaari ba akong mag-upgrade anumang oras?",
+      "a4": "Oo. Maaari kang bumili ng full version anumang oras."
+    },
+    "contact": {
+      "title": "Makipag-ugnayan",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Pangalan",
+      "message": "Mensahe",
+      "submit": "Ipadala"
+    }
+  },
+  "ms": {
+    "nav": {
+      "features": "Ciri-ciri",
+      "pricing": "Harga",
+      "download": "Muat Turun",
+      "faq": "Soalan Lazim",
+      "contact": "Hubungi Kami"
+    },
+    "hero": {
+      "title": "Atur Fail, Bersantai",
+      "subtitle": "Pengelasan automatik AI, organisasi satu klik, pencarian cepat. Membantu Anda menyaring pengetahuan yang benar-benar berguna di era ledakan maklumat.",
+      "cta": "Muat Turun Versi Percubaan Percuma",
+      "learnMore": "Ketahui Lebih Lanjut"
+    },
+    "features": {
+      "feature1": "Organisasi Satu Klik",
+      "feature1Desc": "AI secara automatik menganalisis kandungan fail, pengelasan pintar, tiada operasi manual diperlukan.",
+      "feature2": "Pencarian Cepat",
+      "feature2Desc": "Masukkan sebarang kata kunci, AI membantu anda mencari fail berkaitan, cari dalam folder.",
+      "feature3": "Buat Asal dan Pulihkan",
+      "feature3Desc": "Tidak berpuas dengan hasil pengelasan? Pulihkan satu klik, 5 kali untuk percubaan, tidak terhad untuk versi penuh."
+    },
+    "testimonials": {
+      "user1": "Ahmad - Pekerja Pejabat",
+      "testimonial1": "Akhirnya menemui pembantu hebat untuk mengatur fail! Menghemat banyak masa saya.",
+      "user2": "Fatimah - Pelajar",
+      "testimonial2": "Peperiksaan, bahan, nota semuanya diklasifikasikan secara automatik, kecekapan pembelajaran meningkat!",
+      "user3": "Prof. Ibrahim - Guru",
+      "testimonial3": "Menguruskan bahan pengajaran menjadi sangat mudah, disyorkan untuk semua guru!"
+    },
+    "styles": {
+      "minimalist": "Minimalis Moden",
+      "colorful": "Penuh Warna Meriah",
+      "professional": "Profesional Perniagaan"
+    },
+    "pricing": {
+      "trial": "Versi Percubaan",
+      "trialPrice": "Percuma",
+      "trialDesc": "Sepenuhnya percuma, tiada pembayaran diperlukan",
+      "monthly": "Bulanan",
+      "monthlyPrice": "$4.99 USD / bulan",
+      "monthlyDesc": "Batalkan pada bila-bila masa, tiada komitmen jangka panjang",
+      "yearly": "Tahunan",
+      "yearlyPrice": "$39.99 USD / tahun",
+      "yearlyDesc": "Jimat 33%, paling popular",
+      "lifetime": "Seumur Hidup",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Bayaran sekali, penggunaan seumur hidup"
+    },
+    "download": {
+      "title": "Muat Turun Aplikasi",
+      "subtitle": "Pilih Sistem Operasi Anda",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Akan Datang"
+    },
+    "faq": {
+      "q1": "Apakah jenis fail yang disokong oleh aplikasi?",
+      "a1": "Menyokong semua jenis fail biasa termasuk dokumen, imej, video, audio, arkib, dll.",
+      "q2": "Seberapa tepat pengelasan AI?",
+      "a2": "Ketepatan mencapai 85% dan lebih tinggi. Boleh disesuaikan secara manual jika tidak berpuas.",
+      "q3": "Adakah fail saya akan dimuat naik ke awan?",
+      "a3": "Tidak. Semua fail disimpan di komputer tempatan anda.",
+      "q4": "Bolehkah saya naik taraf pada bila-bila masa?",
+      "a4": "Ya. Anda boleh membeli versi penuh pada bila-bila masa."
+    },
+    "contact": {
+      "title": "Hubungi Kami",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nama",
+      "message": "Mesej",
+      "submit": "Hantar"
+    }
+  },
+  "tr": {
+    "nav": {
+      "features": "Özellikler",
+      "pricing": "Fiyatlandırma",
+      "download": "İndir",
+      "faq": "Sıkça Sorulan Sorular",
+      "contact": "İletişim"
+    },
+    "hero": {
+      "title": "Dosyaları Düzenle, Rahat Ol",
+      "subtitle": "AI otomatik sınıflandırması, tek tıkla organizasyon, hızlı arama. Bilgi patlaması çağında gerçekten yararlı bilgiyi hızlı bir şekilde filtrelemenize yardımcı olur.",
+      "cta": "Ücretsiz Deneme Sürümünü İndir",
+      "learnMore": "Daha Fazla Bilgi"
+    },
+    "features": {
+      "feature1": "Tek Tıkla Organizasyon",
+      "feature1Desc": "AI dosya içeriğini otomatik olarak analiz eder, akıllı sınıflandırma, manuel işlem gerekmez.",
+      "feature2": "Hızlı Arama",
+      "feature2Desc": "Herhangi bir anahtar kelime girin, AI ilgili dosyaları bulmanıza yardımcı olur, klasörlerde arama yapın.",
+      "feature3": "Geri Al ve Geri Yükle",
+      "feature3Desc": "Sınıflandırma sonucundan memnun değil misiniz? Tek tıkla geri yükleme, deneme için 5 kez, tam sürüm için sınırsız."
+    },
+    "testimonials": {
+      "user1": "Ahmet - Ofis Çalışanı",
+      "testimonial1": "Sonunda dosyaları düzenlemek için harika bir yardımcı buldum! Bana çok zaman kazandırdı.",
+      "user2": "Ayşe - Öğrenci",
+      "testimonial2": "Sınavlar, materyaller, notlar hepsi otomatik olarak sınıflandırılıyor, öğrenme verimliliği arttı!",
+      "user3": "Prof. Mehmet - Öğretmen",
+      "testimonial3": "Öğretim materyallerini yönetmek çok kolay hale geldi, tüm öğretmenlere tavsiye edilir!"
+    },
+    "styles": {
+      "minimalist": "Minimalist Modern",
+      "colorful": "Renkli Canlı",
+      "professional": "Profesyonel İşletme"
+    },
+    "pricing": {
+      "trial": "Deneme Sürümü",
+      "trialPrice": "Ücretsiz",
+      "trialDesc": "Tamamen ücretsiz, ödeme gerekmez",
+      "monthly": "Aylık",
+      "monthlyPrice": "$4.99 USD / ay",
+      "monthlyDesc": "İstediğiniz zaman iptal edin, uzun vadeli taahhüt yok",
+      "yearly": "Yıllık",
+      "yearlyPrice": "$39.99 USD / yıl",
+      "yearlyDesc": "%33 tasarruf edin, en popüler",
+      "lifetime": "Ömür Boyu",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Tek ödeme, ömür boyu kullanım"
+    },
+    "download": {
+      "title": "Uygulamayı İndir",
+      "subtitle": "İşletim Sisteminizi Seçin",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Yakında"
+    },
+    "faq": {
+      "q1": "Uygulama hangi dosya türlerini destekler?",
+      "a1": "Belgeler, resimler, videolar, ses, arşivler vb. dahil olmak üzere tüm yaygın dosya türlerini destekler.",
+      "q2": "AI sınıflandırmasının doğruluğu ne kadar?",
+      "a2": "Doğruluk %85 ve üzeri ulaşır. Memnun değilseniz manuel olarak ayarlanabilir.",
+      "q3": "Dosyalarım buluta yüklenecek mi?",
+      "a3": "Hayır. Tüm dosyalar yerel bilgisayarınızda saklanır.",
+      "q4": "İstediğim zaman yükseltebilir miyim?",
+      "a4": "Evet. İstediğiniz zaman tam sürümü satın alabilirsiniz."
+    },
+    "contact": {
+      "title": "İletişim",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Ad",
+      "message": "İleti",
+      "submit": "Gönder"
+    }
+  },
+  "pl": {
+    "nav": {
+      "features": "Funkcje",
+      "pricing": "Ceny",
+      "download": "Pobierz",
+      "faq": "Często Zadawane Pytania",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Organizuj Pliki, Relaksuj Się",
+      "subtitle": "Automatyczna klasyfikacja AI, organizacja jednym klikiem, szybkie wyszukiwanie. Pomaga szybko filtrować naprawdę przydatną wiedzę w erze eksplozji informacji.",
+      "cta": "Pobierz Bezpłatną Wersję Próbną",
+      "learnMore": "Dowiedz Się Więcej"
+    },
+    "features": {
+      "feature1": "Organizacja Jednym Klikiem",
+      "feature1Desc": "AI automatycznie analizuje zawartość pliku, inteligentna klasyfikacja, nie jest wymagana operacja ręczna.",
+      "feature2": "Szybkie Wyszukiwanie",
+      "feature2Desc": "Wpisz dowolne słowo kluczowe, AI pomaga znaleźć powiązane pliki, wyszukuj w folderach.",
+      "feature3": "Cofnij i Przywróć",
+      "feature3Desc": "Niezadowolony z wyniku klasyfikacji? Przywrócenie jednym klikiem, 5 razy dla wersji próbnej, bez ograniczeń dla wersji pełnej."
+    },
+    "testimonials": {
+      "user1": "Jan - Pracownik Biura",
+      "testimonial1": "Wreszcie znalazłem świetnego pomocnika do organizacji plików! Zaoszczędzył mi wiele czasu.",
+      "user2": "Maria - Studentka",
+      "testimonial2": "Egzaminy, materiały, notatki są wszystkie automatycznie klasyfikowane, wydajność nauki wzrosła!",
+      "user3": "Prof. Kowalski - Nauczyciel",
+      "testimonial3": "Zarządzanie materiałami dydaktycznymi stało się bardzo łatwe, polecane dla wszystkich nauczycieli!"
+    },
+    "styles": {
+      "minimalist": "Minimalistyczny Nowoczesny",
+      "colorful": "Kolorowy Żywy",
+      "professional": "Profesjonalny Biznes"
+    },
+    "pricing": {
+      "trial": "Wersja Próbna",
+      "trialPrice": "Bezpłatnie",
+      "trialDesc": "Całkowicie bezpłatnie, nie jest wymagana płatność",
+      "monthly": "Miesięczny",
+      "monthlyPrice": "$4.99 USD / miesiąc",
+      "monthlyDesc": "Anuluj w dowolnym momencie, bez zobowiązań długoterminowych",
+      "yearly": "Roczny",
+      "yearlyPrice": "$39.99 USD / rok",
+      "yearlyDesc": "Zaoszczędź 33%, najczęściej wybierany",
+      "lifetime": "Dożywotni",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Jednorazowa płatność, użytkowanie dożywotnie"
+    },
+    "download": {
+      "title": "Pobierz Aplikację",
+      "subtitle": "Wybierz Swój System Operacyjny",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Wkrótce"
+    },
+    "faq": {
+      "q1": "Jakie typy plików obsługuje aplikacja?",
+      "a1": "Obsługuje wszystkie popularne typy plików, w tym dokumenty, obrazy, wideo, dźwięk, archiwa itp.",
+      "q2": "Jaka jest dokładność klasyfikacji AI?",
+      "a2": "Dokładność wynosi 85% i więcej. Można ją dostosować ręcznie, jeśli nie jest zadowalająca.",
+      "q3": "Czy moje pliki będą przesłane do chmury?",
+      "a3": "Nie. Wszystkie pliki są przechowywane na Twoim lokalnym komputerze.",
+      "q4": "Czy mogę uaktualnić w dowolnym momencie?",
+      "a4": "Tak. Możesz kupić wersję pełną w dowolnym momencie."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nazwa",
+      "message": "Wiadomość",
+      "submit": "Wyślij"
+    }
+  },
+  "nl": {
+    "nav": {
+      "features": "Functies",
+      "pricing": "Prijzen",
+      "download": "Download",
+      "faq": "Veelgestelde Vragen",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Organiseer Bestanden, Ontspan",
+      "subtitle": "Automatische AI-classificatie, organisatie met één klik, snelle zoekopdracht. Helpt u snel nuttige kennis te filteren in het tijdperk van informatieexplosie.",
+      "cta": "Gratis Proefversie Downloaden",
+      "learnMore": "Meer Informatie"
+    },
+    "features": {
+      "feature1": "Organisatie Met Één Klik",
+      "feature1Desc": "AI analyseert automatisch bestandsinhoud, intelligente classificatie, geen handmatige bediening nodig.",
+      "feature2": "Snelle Zoekopdracht",
+      "feature2Desc": "Voer een willekeurig trefwoord in, AI helpt u gerelateerde bestanden te vinden, zoek in mappen.",
+      "feature3": "Ongedaan Maken en Herstellen",
+      "feature3Desc": "Niet tevreden met het classificatieresultaat? Herstellen met één klik, 5 keer voor proef, onbeperkt voor volledige versie."
+    },
+    "testimonials": {
+      "user1": "Jan - Kantoormedewerker",
+      "testimonial1": "Eindelijk een geweldige assistent gevonden voor bestandsorganisatie! Heeft me veel tijd bespaard.",
+      "user2": "Maria - Studente",
+      "testimonial2": "Examens, materialen, aantekeningen worden allemaal automatisch geclassificeerd, leerefficiëntie verbeterd!",
+      "user3": "Prof. de Vries - Leraar",
+      "testimonial3": "Lesmateriaal beheren is erg eenvoudig geworden, aanbevolen voor alle leraren!"
+    },
+    "styles": {
+      "minimalist": "Minimalistisch Modern",
+      "colorful": "Kleurrijk Levendig",
+      "professional": "Professioneel Zakelijk"
+    },
+    "pricing": {
+      "trial": "Proefversie",
+      "trialPrice": "Gratis",
+      "trialDesc": "Volledig gratis, geen betaling vereist",
+      "monthly": "Maandelijks",
+      "monthlyPrice": "$4.99 USD / maand",
+      "monthlyDesc": "Annuleer op elk moment, geen langetermijnverplichting",
+      "yearly": "Jaarlijks",
+      "yearlyPrice": "$39.99 USD / jaar",
+      "yearlyDesc": "Bespaar 33%, meest populair",
+      "lifetime": "Levenslang",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Eenmalige betaling, levenslang gebruik"
+    },
+    "download": {
+      "title": "Toepassing Downloaden",
+      "subtitle": "Kies Uw Besturingssysteem",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Binnenkort"
+    },
+    "faq": {
+      "q1": "Welke bestandstypen ondersteunt de toepassing?",
+      "a1": "Ondersteunt alle veelvoorkomende bestandstypen, inclusief documenten, afbeeldingen, video's, audio, archieven, enz.",
+      "q2": "Hoe nauwkeurig is AI-classificatie?",
+      "a2": "Nauwkeurigheid bereikt 85% en hoger. Kan handmatig worden aangepast als niet tevreden.",
+      "q3": "Worden mijn bestanden naar de cloud geüpload?",
+      "a3": "Nee. Alle bestanden worden opgeslagen op uw lokale computer.",
+      "q4": "Kan ik op elk moment upgraden?",
+      "a4": "Ja. U kunt op elk moment de volledige versie kopen."
+    },
+    "contact": {
+      "title": "Contact",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Naam",
+      "message": "Bericht",
+      "submit": "Verzenden"
+    }
+  },
+  "sv": {
+    "nav": {
+      "features": "Funktioner",
+      "pricing": "Priser",
+      "download": "Ladda ner",
+      "faq": "Vanliga Frågor",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Organisera Filer, Koppla Av",
+      "subtitle": "Automatisk AI-klassificering, one-click-organisation, snabb sökning. Hjälper dig att snabbt filtrera verkligt användbar kunskap i informationsexplosionens tidsålder.",
+      "cta": "Ladda ner Gratis Testversion",
+      "learnMore": "Läs Mer"
+    },
+    "features": {
+      "feature1": "One-Click-Organisation",
+      "feature1Desc": "AI analyserar automatiskt filinnehål, intelligent klassificering, ingen manuell operation krävs.",
+      "feature2": "Snabb Sökning",
+      "feature2Desc": "Ange valfritt nyckelord, AI hjälper dig att hitta relaterade filer, sök i mappar.",
+      "feature3": "Ångra och Återställ",
+      "feature3Desc": "Inte nöjd med klassificeringsresultatet? Återställ med ett klick, 5 gånger för test, obegränsat för fullversion."
+    },
+    "testimonials": {
+      "user1": "Anders - Kontorsarbetare",
+      "testimonial1": "Äntligen hittat en bra assistent för filorganisation! Sparade mig mycket tid.",
+      "user2": "Anna - Student",
+      "testimonial2": "Prov, material, anteckningar klassificeras alla automatiskt, läreffektiviteten förbättrades!",
+      "user3": "Prof. Andersson - Lärare",
+      "testimonial3": "Hantering av undervisningsmaterial blev mycket enkelt, rekommenderas för alla lärare!"
+    },
+    "styles": {
+      "minimalist": "Minimalistisk Modern",
+      "colorful": "Färgrik Vibrant",
+      "professional": "Professionell Affär"
+    },
+    "pricing": {
+      "trial": "Testversion",
+      "trialPrice": "Gratis",
+      "trialDesc": "Helt gratis, ingen betalning krävs",
+      "monthly": "Månatlig",
+      "monthlyPrice": "$4.99 USD / månad",
+      "monthlyDesc": "Avbryt när som helst, ingen långsiktig åtagande",
+      "yearly": "Årlig",
+      "yearlyPrice": "$39.99 USD / år",
+      "yearlyDesc": "Spara 33%, mest populär",
+      "lifetime": "Livstid",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Engångsbetaling, livstidsanvändning"
+    },
+    "download": {
+      "title": "Ladda ner Applikation",
+      "subtitle": "Välj Ditt Operativsystem",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Kommer Snart"
+    },
+    "faq": {
+      "q1": "Vilka filtyper stöder applikationen?",
+      "a1": "Stöder alla vanliga filtyper inklusive dokument, bilder, videor, ljud, arkiv, etc.",
+      "q2": "Hur korrekt är AI-klassificering?",
+      "a2": "Noggrannheten når 85% och högre. Kan justeras manuellt om inte nöjd.",
+      "q3": "Kommer mina filer att laddas upp till molnet?",
+      "a3": "Nej. Alla filer lagras på din lokala dator.",
+      "q4": "Kan jag uppgradera när som helst?",
+      "a4": "Ja. Du kan köpa fullversionen när som helst."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Namn",
+      "message": "Meddelande",
+      "submit": "Skicka"
+    }
+  },
+  "da": {
+    "nav": {
+      "features": "Funktioner",
+      "pricing": "Priser",
+      "download": "Download",
+      "faq": "Ofte Stillede Spørgsmål",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Organiser Filer, Slap Af",
+      "subtitle": "Automatisk AI-klassificering, one-click-organisation, hurtig søgning. Hjælper dig med hurtigt at filtrere virkelig nyttig viden i informationseksplosionens tidsalder.",
+      "cta": "Download Gratis Prøveversion",
+      "learnMore": "Lær Mere"
+    },
+    "features": {
+      "feature1": "One-Click-Organisation",
+      "feature1Desc": "AI analyserer automatisk filindhold, intelligent klassificering, ingen manuel operation påkrævet.",
+      "feature2": "Hurtig Søgning",
+      "feature2Desc": "Indtast ethvert nøgleord, AI hjælper dig med at finde relaterede filer, søg i mapper.",
+      "feature3": "Fortryd og Gendan",
+      "feature3Desc": "Ikke tilfreds med klassificeringsresultatet? Gendan med et klik, 5 gange til test, ubegrænset til fuld version."
+    },
+    "testimonials": {
+      "user1": "Anders - Kontormedarbejder",
+      "testimonial1": "Endelig fundet en god assistent til filorganisation! Sparede mig meget tid.",
+      "user2": "Anna - Studerende",
+      "testimonial2": "Prøver, materialer, noter klassificeres alle automatisk, læringseffektiviteten forbedret!",
+      "user3": "Prof. Hansen - Lærer",
+      "testimonial3": "Håndtering af undervisningsmateriale blev meget nemt, anbefales til alle lærere!"
+    },
+    "styles": {
+      "minimalist": "Minimalistisk Moderne",
+      "colorful": "Farverig Vibrant",
+      "professional": "Professionel Forretning"
+    },
+    "pricing": {
+      "trial": "Prøveversion",
+      "trialPrice": "Gratis",
+      "trialDesc": "Helt gratis, ingen betaling påkrævet",
+      "monthly": "Månedlig",
+      "monthlyPrice": "$4.99 USD / måned",
+      "monthlyDesc": "Annuller når som helst, ingen langsigtet forpligtelse",
+      "yearly": "Årlig",
+      "yearlyPrice": "$39.99 USD / år",
+      "yearlyDesc": "Spar 33%, mest populær",
+      "lifetime": "Livstid",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Engangsbetaling, livsvarig brug"
+    },
+    "download": {
+      "title": "Download Applikation",
+      "subtitle": "Vælg Dit Operativsystem",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Kommer Snart"
+    },
+    "faq": {
+      "q1": "Hvilke filtyper understøtter applikationen?",
+      "a1": "Understøtter alle almindelige filtyper, herunder dokumenter, billeder, videoer, lyd, arkiver osv.",
+      "q2": "Hvor nøjagtig er AI-klassificering?",
+      "a2": "Nøjagtighed når 85% og derover. Kan justeres manuelt hvis ikke tilfreds.",
+      "q3": "Vil mine filer blive uploadet til skyen?",
+      "a3": "Nej. Alle filer gemmes på din lokale computer.",
+      "q4": "Kan jeg opgradere når som helst?",
+      "a4": "Ja. Du kan købe fuldversionen når som helst."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Navn",
+      "message": "Besked",
+      "submit": "Indsend"
+    }
+  },
+  "fi": {
+    "nav": {
+      "features": "Ominaisuudet",
+      "pricing": "Hinnoittelu",
+      "download": "Lataa",
+      "faq": "Usein Kysytyt Kysymykset",
+      "contact": "Ota Yhteyttä"
+    },
+    "hero": {
+      "title": "Järjestä Tiedostot, Rentoudu",
+      "subtitle": "Tekoälyn automaattinen luokittelu, yhden napsautuksen organisointi, nopea haku. Auttaa sinua suodattamaan todella hyödyllistä tietoa tietojen räjähdyksen aikakaudella.",
+      "cta": "Lataa Ilmainen Kokeiluversio",
+      "learnMore": "Lue Lisää"
+    },
+    "features": {
+      "feature1": "Yhden Napsautuksen Organisointi",
+      "feature1Desc": "Tekoäly analysoi automaattisesti tiedoston sisältöä, älykäs luokittelu, ei manuaalista toimintoa tarvita.",
+      "feature2": "Nopea Haku",
+      "feature2Desc": "Syötä mikä tahansa avainsana, tekoäly auttaa sinua löytämään asiaan liittyviä tiedostoja, etsi kansioista.",
+      "feature3": "Kumoa ja Palauta",
+      "feature3Desc": "Etkö ole tyytyväinen luokittelutulokseen? Palauta yhdellä napsautuksella, 5 kertaa kokeilussa, rajoittamaton koko versiossa."
+    },
+    "testimonials": {
+      "user1": "Jussi - Toimistotyöntekijä",
+      "testimonial1": "Viimeinkin löysin loistavan avustajan tiedostojen organisointiin! Säästytti minulle paljon aikaa.",
+      "user2": "Maria - Opiskelija",
+      "testimonial2": "Kokeet, materiaalit, muistiinpanot luokitellaan kaikki automaattisesti, oppimisen tehokkuus parantui!",
+      "user3": "Prof. Virtanen - Opettaja",
+      "testimonial3": "Opetusmateriaalin hallinnasta tuli erittäin helppoa, suositeltu kaikille opettajille!"
+    },
+    "styles": {
+      "minimalist": "Minimalistinen Moderni",
+      "colorful": "Värikäs Elävä",
+      "professional": "Ammattimainen Liiketoiminta"
+    },
+    "pricing": {
+      "trial": "Kokeiluversio",
+      "trialPrice": "Ilmainen",
+      "trialDesc": "Täysin ilmainen, maksua ei vaadita",
+      "monthly": "Kuukausittain",
+      "monthlyPrice": "$4.99 USD / kuukausi",
+      "monthlyDesc": "Peruuta milloin tahansa, ei pitkäaikaista sitoumusta",
+      "yearly": "Vuosittain",
+      "yearlyPrice": "$39.99 USD / vuosi",
+      "yearlyDesc": "Säästä 33%, suosituin",
+      "lifetime": "Elinikäinen",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Kertamaksu, elinikäinen käyttö"
+    },
+    "download": {
+      "title": "Lataa Sovellus",
+      "subtitle": "Valitse Käyttöjärjestelmäsi",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Tulossa Pian"
+    },
+    "faq": {
+      "q1": "Mitä tiedostotyyppejä sovellus tukee?",
+      "a1": "Tukee kaikkia yleisiä tiedostotyyppejä, mukaan lukien asiakirjat, kuvat, videot, ääni, arkistot jne.",
+      "q2": "Kuinka tarkka tekoälyn luokittelu on?",
+      "a2": "Tarkkuus saavuttaa 85% ja enemmän. Voidaan säätää manuaalisesti, jos ei ole tyytyväinen.",
+      "q3": "Lataatko tiedostoni pilveen?",
+      "a3": "Ei. Kaikki tiedostot tallennetaan paikalliselle tietokoneellesi.",
+      "q4": "Voinko päivittää milloin tahansa?",
+      "a4": "Kyllä. Voit ostaa täyden version milloin tahansa."
+    },
+    "contact": {
+      "title": "Ota Yhteyttä",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Nimi",
+      "message": "Viesti",
+      "submit": "Lähetä"
+    }
+  },
+  "no": {
+    "nav": {
+      "features": "Funksjoner",
+      "pricing": "Priser",
+      "download": "Last Ned",
+      "faq": "Ofte Stilte Spørsmål",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Organiser Filer, Slapp Av",
+      "subtitle": "Automatisk AI-klassifisering, one-click-organisering, rask søk. Hjelper deg med å raskt filtrere virkelig nyttig kunnskap i informasjonseksplosjonens tidsalder.",
+      "cta": "Last Ned Gratis Prøveversjon",
+      "learnMore": "Les Mer"
+    },
+    "features": {
+      "feature1": "One-Click-Organisering",
+      "feature1Desc": "AI analyserer automatisk filinnhold, intelligent klassifisering, ingen manuell betjening kreves.",
+      "feature2": "Rask Søk",
+      "feature2Desc": "Skriv inn hvilket som helst nøkkelord, AI hjelper deg med å finne relaterte filer, søk i mapper.",
+      "feature3": "Angre og Gjenopprett",
+      "feature3Desc": "Ikke fornøyd med klassifiseringsresultatet? Gjenopprett med ett klikk, 5 ganger for test, ubegrenset for full versjon."
+    },
+    "testimonials": {
+      "user1": "Anders - Kontorarbeider",
+      "testimonial1": "Endelig funnet en god assistent for filorganisering! Sparte meg mye tid.",
+      "user2": "Anna - Student",
+      "testimonial2": "Eksamener, materialer, notater klassifiseres alle automatisk, læringseffektiviteten forbedret!",
+      "user3": "Prof. Andersen - Lærer",
+      "testimonial3": "Håndtering av undervisningsmateriell ble veldig enkelt, anbefales til alle lærere!"
+    },
+    "styles": {
+      "minimalist": "Minimalistisk Moderne",
+      "colorful": "Fargerik Vibrant",
+      "professional": "Profesjonell Forretning"
+    },
+    "pricing": {
+      "trial": "Prøveversjon",
+      "trialPrice": "Gratis",
+      "trialDesc": "Helt gratis, ingen betaling kreves",
+      "monthly": "Månedlig",
+      "monthlyPrice": "$4.99 USD / måned",
+      "monthlyDesc": "Avbryt når som helst, ingen langsiktig forpliktelse",
+      "yearly": "Årlig",
+      "yearlyPrice": "$39.99 USD / år",
+      "yearlyDesc": "Spar 33%, mest populær",
+      "lifetime": "Livstid",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Engangsbetaling, livstidsbruk"
+    },
+    "download": {
+      "title": "Last Ned Applikasjon",
+      "subtitle": "Velg Operativsystemet Ditt",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Kommer Snart"
+    },
+    "faq": {
+      "q1": "Hvilke filtyper støtter applikasjonen?",
+      "a1": "Støtter alle vanlige filtyper, inkludert dokumenter, bilder, videoer, lyd, arkiver osv.",
+      "q2": "Hvor nøyaktig er AI-klassifisering?",
+      "a2": "Nøyaktighet når 85% og høyere. Kan justeres manuelt hvis ikke fornøyd.",
+      "q3": "Vil filene mine bli lastet opp til skyen?",
+      "a3": "Nei. Alle filer lagres på din lokale datamaskin.",
+      "q4": "Kan jeg oppgradere når som helst?",
+      "a4": "Ja. Du kan kjøpe full versjon når som helst."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Navn",
+      "message": "Melding",
+      "submit": "Send"
+    }
+  },
+  "el": {
+    "nav": {
+      "features": "Χαρακτηριστικά",
+      "pricing": "Τιμολόγηση",
+      "download": "Λήψη",
+      "faq": "Συχνές Ερωτήσεις",
+      "contact": "Επικοινωνία"
+    },
+    "hero": {
+      "title": "Οργανώστε Αρχεία, Χαλαρώστε",
+      "subtitle": "Αυτόματη ταξινόμηση AI, οργάνωση με ένα κλικ, γρήγορη αναζήτηση. Σας βοηθά να φιλτράρετε γρήγορα πραγματικά χρήσιμες γνώσεις στην εποχή της έκρηξης πληροφοριών.",
+      "cta": "Κάντε Λήψη Δωρεάν Δοκιμαστικής Έκδοσης",
+      "learnMore": "Μάθετε Περισσότερα"
+    },
+    "features": {
+      "feature1": "Οργάνωση Με Ένα Κλικ",
+      "feature1Desc": "Το AI αναλύει αυτόματα το περιεχόμενο του αρχείου, έξυπνη ταξινόμηση, δεν απαιτείται χειροκίνητη λειτουργία.",
+      "feature2": "Γρήγορη Αναζήτηση",
+      "feature2Desc": "Εισαγάγετε οποιαδήποτε λέξη-κλειδί, το AI σας βοηθά να βρείτε σχετικά αρχεία, αναζήτηση σε φακέλους.",
+      "feature3": "Αναίρεση Και Επαναφορά",
+      "feature3Desc": "Δεν είστε ικανοποιημένοι με το αποτέλεσμα ταξινόμησης; Επαναφορά με ένα κλικ, 5 φορές για δοκιμή, απεριόριστο για πλήρη έκδοση."
+    },
+    "testimonials": {
+      "user1": "Γιάννης - Υπάλληλος Γραφείου",
+      "testimonial1": "Τέλος πάντων βρήκα ένα υπέροχο βοηθό για την οργάνωση αρχείων! Μου έσωσε πολύ χρόνο.",
+      "user2": "Μαρία - Φοιτήτρια",
+      "testimonial2": "Εξετάσεις, υλικά, σημειώσεις ταξινομούνται όλα αυτόματα, η αποδοτικότητα μάθησης βελτιώθηκε!",
+      "user3": "Καθ. Παπαδόπουλος - Δάσκαλος",
+      "testimonial3": "Η διαχείριση του διδακτικού υλικού έγινε πολύ εύκολη, συνιστάται σε όλους τους δασκάλους!"
+    },
+    "styles": {
+      "minimalist": "Ελαχιμαλιστικό Σύγχρονο",
+      "colorful": "Ζωηρό Χρωματιστό",
+      "professional": "Επαγγελματικό Επιχείρηση"
+    },
+    "pricing": {
+      "trial": "Δοκιμαστική Έκδοση",
+      "trialPrice": "Δωρεάν",
+      "trialDesc": "Εντελώς δωρεάν, δεν απαιτείται πληρωμή",
+      "monthly": "Μηνιαία",
+      "monthlyPrice": "$4.99 USD / μήνα",
+      "monthlyDesc": "Ακύρωση ανά πάσα στιγμή, χωρίς μακροπρόθεσμη δέσμευση",
+      "yearly": "Ετήσια",
+      "yearlyPrice": "$39.99 USD / έτος",
+      "yearlyDesc": "Εξοικονομήστε 33%, πιο δημοφιλές",
+      "lifetime": "Διά Βίου",
+      "lifetimePrice": "$99.99 USD",
+      "lifetimeDesc": "Μία φορά πληρωμή, διά βίου χρήση"
+    },
+    "download": {
+      "title": "Λήψη Εφαρμογής",
+      "subtitle": "Επιλέξτε Το Λειτουργικό Σας Σύστημα",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "comingSoon": "Σύντομα"
+    },
+    "faq": {
+      "q1": "Ποιους τύπους αρχείων υποστηρίζει η εφαρμογή;",
+      "a1": "Υποστηρίζει όλους τους κοινούς τύπους αρχείων, συμπεριλαμβανομένων εγγράφων, εικόνων, βίντεο, ήχου, αρχείων κ.λπ.",
+      "q2": "Πόσο ακριβής είναι η ταξινόμηση AI;",
+      "a2": "Η ακρίβεια φτάνει το 85% και άνω. Μπορεί να προσαρμοστεί χειροκίνητα εάν δεν είστε ικανοποιημένοι.",
+      "q3": "Θα ανέβουν τα αρχεία μου στο cloud;",
+      "a3": "Όχι. Όλα τα αρχεία αποθηκεύονται στον τοπικό σας υπολογιστή.",
+      "q4": "Μπορώ να αναβαθμίσω ανά πάσα στιγμή;",
+      "a4": "Ναι. Μπορείτε να αγοράσετε την πλήρη έκδοση ανά πάσα στιγμή."
+    },
+    "contact": {
+      "title": "Επικοινωνία",
+      "email": "contact@ai-file-organizer.com",
+      "name": "Όνομα",
+      "message": "Μήνυμα",
+      "submit": "Αποστολή"
+    }
+  },
+  "cs": {
+    "nav": {
+      "features": "Funkce",
+      "pricing": "Ceny",
+      "download": "Stažení",
+      "faq": "Často Kladené Otázky",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Organizujte Soubory, Relaxujte",
+      "subtitle": "Automatická klasifikace AI, organizace jedním kliknutím, rychlé vyhledávání. Pomáhá vám rychle filtrovat skutečně užitečné znalosti v éře informační exploze.",
+      "cta": "Stáhněte Si Bezplatnou Zkušební Verzi",
+      "learnMore": "Více Informací"
+    },
+    "features": {
+      "feature1": "Organizace Jedním Kliknutím",
+      "feature1Desc": "AI automaticky analyzuje obsah souboru, inteligentní klasifikace, není vyžadována ruční operace.",
+      "feature2": "Rychlé Vyhledávání",
+      "feature2Desc": "Zadejte libovolné klíčové slovo, AI vám pomůže najít související soubory, hledejte ve složkách.",
+      "feature3": "Vrátit Zpět a Obnovit
